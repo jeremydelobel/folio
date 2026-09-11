@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const MANIFEST_URL = "/rsrc/photo-library.json";
+  const MANIFEST_URL = "/rsrc/data/photo-library.json";
   const STORAGE_PREFIX = "photo-layout-editor:v2:";
   const SELECTED_COLLECTION_KEY = `${STORAGE_PREFIX}selected-project`;
   const MAX_HISTORY = 40;

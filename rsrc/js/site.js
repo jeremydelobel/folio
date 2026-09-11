@@ -2058,7 +2058,7 @@ const initPhotoGrid = async () => {
     return;
   }
 
-  const photoLibrarySource = "/rsrc/photo-library.json";
+  const photoLibrarySource = "/rsrc/data/photo-library.json";
   const photoPlaceholderSource =
     "data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=";
   const requestedPhotoProjectKey =
@@ -3727,12 +3727,12 @@ const initPhotoGrid = async () => {
 
       syncPhotographyPatternLayer(
         photographyPatternBase,
-        "./rsrc/Keyframe-Grise.svg",
+        "./rsrc/ui/keyframe-gray.svg",
         trackHeight
       );
       syncPhotographyPatternLayer(
         photographyPatternFocus,
-        "./rsrc/Keyframe.svg",
+        "./rsrc/ui/keyframe.svg",
         trackHeight
       );
       syncPhotographyPatternOffset();
@@ -4659,12 +4659,12 @@ const initVideoTimelineScene = () => {
     syncVideoTimelineLinePositions(currentLineRatios, patternWidth);
     syncVideoTimelinePatternLayer(
       videoTimelinePatternBase,
-      "./rsrc/Keyframe-Grise.svg",
+      "./rsrc/ui/keyframe-gray.svg",
       trackHeight
     );
     syncVideoTimelinePatternLayer(
       videoTimelinePatternFocus,
-      "./rsrc/Keyframe.svg",
+      "./rsrc/ui/keyframe.svg",
       trackHeight
     );
     syncMobileVideoTimelinePattern();

@@ -1,13 +1,13 @@
 @font-face {
   font-family: "Neue Montreal";
-  src: url("./rsrc/font/NeueMontreal-Regular.otf") format("opentype");
+  src: url("../font/NeueMontreal-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Neue Montreal";
-  src: url("./rsrc/font/NeueMontreal-Medium.otf") format("opentype");
+  src: url("../font/NeueMontreal-Medium.otf") format("opentype");
   font-weight: 500;
   font-style: normal;
 }

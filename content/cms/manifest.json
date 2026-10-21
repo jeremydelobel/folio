@@ -56,7 +56,7 @@
       "client": "McSkyz",
       "clientUrl": "https://www.youtube.com/@McSkyz",
       "description": "Editing narrative-driven videos centered around disturbing criminal cases, with a strong focus on atmosphere and tension. The pacing, sound design, and visual direction were all shaped to create a heavy, unsettling tone, supported by dark motion graphics and animations that reinforce the storytelling without overpowering it.",
-      "endDate": "2026-06-05",
+      "endDate": "",
       "id": "953c63b75b4c4b4aaf0133723787b6cb",
       "images": [
         "09e0062b82c14821863804f2786371cf",
@@ -3562,7 +3562,7 @@
       "url": "/photography/ewc-26"
     }
   ],
-  "revision": "9a8e831c6af8cc91bf0f64c1568c704ab255801b29cd14aa45495320d3bcdac7",
+  "revision": "a2b2493150008d0cd2139cd8c09fe24705029143bfc183589542ccf01853ac74",
   "version": 1,
   "videoShowcaseId": "8690d749560241fb81228012e8f18f9c"
 }

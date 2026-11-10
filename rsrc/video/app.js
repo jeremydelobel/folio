@@ -1,5 +1,5 @@
 import { beginMediaLoad } from '/rsrc/js/media-loading.js';
-import { loadContent } from '/rsrc/js/cms.js';
+import { loadContent, videoSource } from '/rsrc/js/cms.js?v=20261110-perf';
 
 const stage = document.querySelector('.project');
 const slides = document.querySelector('.project__slides');
@@ -189,7 +189,7 @@ function ensureReady(item, allowRetry = false) {
     item.video.addEventListener('loadeddata', ready);
     item.video.addEventListener('canplay', ready);
     item.video.addEventListener('error', fail);
-    item.video.src = item.data.video.url;
+    item.video.src = videoSource(item.data.video, item.video);
     item.video.load();
   }).catch(error => {
     item.failed = true;

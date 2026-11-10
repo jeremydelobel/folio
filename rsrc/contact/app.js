@@ -1,4 +1,4 @@
-import { loadContent } from "../js/cms.js";
+import { loadContent } from "/rsrc/js/cms.js?v=20261110-perf";
 
 const reel = document.querySelector(".contact-reel");
 const track = reel.querySelector(".contact-reel__track");

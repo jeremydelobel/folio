@@ -1,8 +1,8 @@
 import { loadMediaImage, cancelImageLoad } from "/rsrc/js/media-loading.js";
 import { Gallery } from "./gallery.js?v=20260928-touch-drag";
 import { ProjectMetadata } from "./metadata.js";
-import { ProjectVideo } from "./video.js";
-import { loadContent } from "/rsrc/js/cms.js?v=20261008-lightbox";
+import { ProjectVideo } from "./video.js?v=20261110-perf";
+import { loadContent } from "/rsrc/js/cms.js?v=20261110-perf";
 
 const isVideo = document.body.dataset.category === "video";
 const main = document.querySelector("main");
@@ -112,10 +112,13 @@ async function load() {
       speed: isVideo ? 24 : 12,
     });
     // Lay out and decode the first visible rows behind the black curtain.
+    // Off-screen photos are lazy: they never load under the curtain, so waiting
+    // for them only held every project page until the deadline.
     gallery.layout();
     let imageDeadline;
+    const visibleImages = [...container.querySelectorAll("img")].filter(image => image.loading !== "lazy");
     await Promise.race([
-      Promise.all([...container.querySelectorAll("img")].map(image => image.decode().catch(() => {}))),
+      Promise.all(visibleImages.map(image => image.decode().catch(() => {}))),
       new Promise(resolve => { imageDeadline = setTimeout(resolve, 3000); }),
     ]);
     clearTimeout(imageDeadline);

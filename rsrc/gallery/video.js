@@ -1,4 +1,5 @@
 import { beginMediaLoad } from "/rsrc/js/media-loading.js";
+import { videoSource } from "/rsrc/js/cms.js?v=20261110-perf";
 
 export class ProjectVideo {
   constructor(surface) {
@@ -72,7 +73,7 @@ export class ProjectVideo {
     this.video.addEventListener("canplay", ready, { signal });
     this.video.addEventListener("error", fail, { signal });
     this.deadline = setTimeout(fail, 15000);
-    this.video.src = project.video.url;
+    this.video.src = videoSource(project.video, this.video);
     this.video.load();
     this.play();
   }

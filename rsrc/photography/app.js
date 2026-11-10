@@ -1,4 +1,4 @@
-import { loadContent } from '/rsrc/js/cms.js';
+import { loadContent } from '/rsrc/js/cms.js?v=20261110-perf';
 import { Showcase } from './showcase.js';
 
 const stage = document.querySelector('.project');

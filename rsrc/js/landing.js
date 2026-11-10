@@ -1,7 +1,7 @@
 "use strict";
 
 import { beginMediaLoad } from "./media-loading.js";
-import { loadContent } from "./cms.js";
+import { loadContent, videoSource } from "./cms.js?v=20261110-perf";
 
 let photographySources = [];
 
@@ -92,9 +92,7 @@ const createLandingLoader = (visible) => {
   const command = element.querySelector(".landing-loader__command");
   const track = element.querySelector(".landing-loader__track");
   const fill = element.querySelector(".landing-loader__progress");
-  const timers = new Set();
-  let commandQueue = [];
-  let previousCommand = "";
+  let commandAnimations = [];
   let progressFrame = 0;
   let target = 0;
   let displayed = 0;
@@ -108,75 +106,59 @@ const createLandingLoader = (visible) => {
   fill.style.transform = "scaleX(0)";
   track.setAttribute("aria-valuenow", "0");
 
-  const later = (callback, delay) => {
-    const timer = window.setTimeout(() => {
-      timers.delete(timer);
-      callback();
-    }, delay);
-    timers.add(timer);
-  };
-
   const stopCommands = () => {
-    timers.forEach((timer) => window.clearTimeout(timer));
-    timers.clear();
-    command.querySelectorAll(".landing-loader__character").forEach((character) => {
-      character.style.opacity = window.getComputedStyle(character).opacity;
-      character.getAnimations().forEach((animation) => animation.cancel());
-    });
-  };
-
-  const takeNextCommand = () => {
-    if (!commandQueue.length) {
-      commandQueue = shuffle(loadingCommands.slice());
-      if (commandQueue[0] === previousCommand) {
-        [commandQueue[0], commandQueue[1]] = [commandQueue[1], commandQueue[0]];
-      }
-    }
-    previousCommand = commandQueue.shift();
-    return previousCommand;
-  };
-
-  const showCommand = () => {
-    if (stopped || !visible) return;
-    const line = document.createElement("span");
-    line.className = "landing-loader__line";
-    const characters = Array.from(takeNextCommand(), (letter) => {
-      const character = document.createElement("span");
-      character.className = "landing-loader__character";
-      character.textContent = letter;
-      line.appendChild(character);
-      return character;
-    });
-    command.appendChild(line);
-    characters.forEach((character, position) => {
-      character.animate({ opacity: [0, 1] }, {
-        duration: 40, delay: position * 12, fill: "forwards",
-      });
-    });
-    const sweepDuration = (characters.length - 1) * 12 + 40;
-    later(() => {
-      characters.forEach((character, position) => {
-        character.animate({ opacity: [1, 0] }, {
-          duration: 40, delay: position * 12, fill: "forwards",
-        });
-      });
-      later(showCommand, 80);
-      later(() => {
-        line.getAnimations({ subtree: true }).forEach((animation) => animation.cancel());
-        line.remove();
-      }, sweepDuration);
-    }, sweepDuration + 300);
+    commandAnimations.forEach((animation) => animation.cancel());
+    commandAnimations = [];
   };
 
   const syncCommands = () => {
     stopCommands();
     command.replaceChildren();
     if (stopped || !visible) return;
+    const commands = shuffle(loadingCommands.slice());
     if (reducedMotion.matches) {
-      command.textContent = takeNextCommand();
-    } else {
-      showCommand();
+      command.textContent = commands[0];
+      return;
     }
+
+    const characterDuration = 40;
+    const characterDelay = 12;
+    const holdDuration = 300;
+    const overlapDelay = 80;
+    const sweeps = commands.map((text) =>
+      (Array.from(text).length - 1) * characterDelay + characterDuration);
+    const cycleDuration = sweeps.reduce((total, sweep) =>
+      total + sweep + holdDuration + overlapDelay, 0);
+    let commandStart = 0;
+
+    // Schedule the entire repeating sequence on the browser's animation clock.
+    // Media loading and progress updates never need to advance the text loop.
+    commands.forEach((text, index) => {
+      const line = document.createElement("span");
+      line.className = "landing-loader__line";
+      command.appendChild(line);
+      const eraseStart = sweeps[index] + holdDuration;
+      Array.from(text).forEach((letter, position) => {
+        const character = document.createElement("span");
+        character.className = "landing-loader__character";
+        character.textContent = letter;
+        line.appendChild(character);
+        commandAnimations.push(character.animate([
+          { opacity: 0, offset: 0 },
+          { opacity: 1, offset: characterDuration / cycleDuration },
+          { opacity: 1, offset: eraseStart / cycleDuration },
+          { opacity: 0, offset: (eraseStart + characterDuration) / cycleDuration },
+          { opacity: 0, offset: 1 },
+        ], {
+          duration: cycleDuration,
+          delay: commandStart + position * characterDelay,
+          iterations: Infinity,
+        }));
+      });
+      commandStart += sweeps[index] + holdDuration + overlapDelay;
+    });
+    const startTime = document.timeline.currentTime;
+    commandAnimations.forEach((animation) => { animation.startTime = startTime; });
   };
 
   const paintProgress = (time) => {
@@ -209,8 +191,6 @@ const createLandingLoader = (visible) => {
   return {
     progress,
     finish() {
-      stopped = true;
-      stopCommands();
       if (!visible) return Promise.resolve();
       return new Promise((resolve) => {
         finishResolve = resolve;
@@ -489,9 +469,9 @@ const openLanding = async ({ restored = false } = {}) => {
     console.error("Unable to prepare landing media:", error);
     videos.forEach(useVideoFallback);
     await waitForMinimumLoading().catch(() => {});
-    loader.dispose();
     if (signal.aborted) return;
     await window.PageTransition.reveal({ style: showLoader ? "wipe" : "fade" });
+    loader.dispose();
     if (!signal.aborted) {
       landingIsReady = true;
       syncMotionPreference();
@@ -810,12 +790,13 @@ const initializeLanding = async () => {
   for (const video of videos) videoLoading.set(video, beginMediaLoad(video.parentElement));
   if (slideshow) photoLoading = beginMediaLoad(slideshow);
   try {
-    const { manifest, media } = await loadContent(AbortSignal.timeout(8000));
+    const { manifest, media, showcaseVideo } = await loadContent(AbortSignal.timeout(8000));
     photographySources = getCmsPhotographySources(manifest, media);
-    const showcase = media.get(manifest.videoShowcaseId)?.variants.video;
     for (const video of videos) {
-      if (showcase) {
-        video.src = showcase.url;
+      if (showcaseVideo) {
+        // The first frame stays visible if autoplay is refused (e.g. Low Power Mode).
+        if (showcaseVideo.poster) video.poster = showcaseVideo.poster;
+        video.src = videoSource(showcaseVideo, video);
         video.load();
       } else useVideoFallback(video);
     }

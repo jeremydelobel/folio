@@ -114,11 +114,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/0011eb64660e4429a65638666849878e/c34cf534f73c7a393d01398ed81dd2f46048718160e396a78895f3f985b37a28/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 163694,
+          "url": "/content/cms/media/photo/rlcs-paris-major/0011eb64660e4429a65638666849878e/9af65bbbb08c7debca3b074bd7666dc1cd4788a552dd318cc7e9f478a32c72d4/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 64600,
           "url": "/content/cms/media/photo/rlcs-paris-major/0011eb64660e4429a65638666849878e/fb00af0ba35b3d3d959d4da642b3d5f4b0933f3cf4f94d02104386f097997c63/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 57224,
+          "url": "/content/cms/media/photo/rlcs-paris-major/0011eb64660e4429a65638666849878e/44c6a5d7b552fc0c8d0b2f80d35f4f4aa813580861d1fad4285b359adb0d1623/small.avif",
           "width": 800
         }
       }
@@ -135,11 +149,25 @@
           "url": "/content/cms/media/photo/ewc-26/04700f6b0cc940ebb6a6902f35ac4542/b7d09812977e22f0c4aa67cf3e7d0b66e7b9c3447490e80d5f15602dd1111ed5/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 87774,
+          "url": "/content/cms/media/photo/ewc-26/04700f6b0cc940ebb6a6902f35ac4542/b0eeea3465f22d67768bf4a00313723a5d7d6145b6c10f3535906eacbe63ae87/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 40778,
           "url": "/content/cms/media/photo/ewc-26/04700f6b0cc940ebb6a6902f35ac4542/92dd8f813e28008e165c7d36d1be6b92ddc3420234442d12c7241eab207e981b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 35017,
+          "url": "/content/cms/media/photo/ewc-26/04700f6b0cc940ebb6a6902f35ac4542/19cb00bd89da1412a4104418de10c99b5c7249fa361e6aad314ac644a1ddc0d8/small.avif",
           "width": 800
         }
       }
@@ -156,11 +184,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/083af9ecf8274a72bbe33cd251a14562/1f31e8e6673d9ab458248527b1f2e3283ac3f19e95eaa544236127fa68a3eb7c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 42799,
+          "url": "/content/cms/media/photo/rlcs-paris-major/083af9ecf8274a72bbe33cd251a14562/af45fa0a8cfd7f45b2fa9a46752b88a46d19990c2b7e6f50b2205e726daaca9e/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 26782,
           "url": "/content/cms/media/photo/rlcs-paris-major/083af9ecf8274a72bbe33cd251a14562/756070bce7ac088673c181659a095aba60c00976597e474d756b2a4d7e341091/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 16844,
+          "url": "/content/cms/media/photo/rlcs-paris-major/083af9ecf8274a72bbe33cd251a14562/077977de7ebb6938d5573e159c6767501c99b85d53a7cdfb925824690e4a558f/small.avif",
           "width": 800
         }
       }
@@ -177,11 +219,25 @@
           "url": "/content/cms/media/video/mcskyz-hvf/09e0062b82c14821863804f2786371cf/3402eb9a1db96c516571bc145560acb9fd1951958ee521910d72b1de78a7aa0a/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 38716,
+          "url": "/content/cms/media/video/mcskyz-hvf/09e0062b82c14821863804f2786371cf/9738235049dd6b8e951ed31fa89c7980472d0f1271a42a4ca40e5f5c45bcb567/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 12814,
           "url": "/content/cms/media/video/mcskyz-hvf/09e0062b82c14821863804f2786371cf/9dca2dd02c55bbfc5d957a1964babe3dcad05beac9be33c10302800c45b289f5/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 10174,
+          "url": "/content/cms/media/video/mcskyz-hvf/09e0062b82c14821863804f2786371cf/198e8160a1a6a50119b03aca3d71a6413ded1cf099c6a28588b4f6e69b8e3860/small.avif",
           "width": 800
         }
       }
@@ -198,11 +254,25 @@
           "url": "/content/cms/media/photo/ewc-26/0c1ff2ac98214856965ba6c6847180d7/8a2f42e65e1445cb4024265c9488dacd7631561bf19b54afd8c550a0c847325b/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 48054,
+          "url": "/content/cms/media/photo/ewc-26/0c1ff2ac98214856965ba6c6847180d7/0af682dc0801cf72f55bd899045cd46fca169d84044852b649b5f7b692d9ced9/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 26318,
           "url": "/content/cms/media/photo/ewc-26/0c1ff2ac98214856965ba6c6847180d7/7d3e1e6016b3cc9368822b2e1bc6c2f3b8b6b2d1ea92455c090525d39a64e8fa/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 18004,
+          "url": "/content/cms/media/photo/ewc-26/0c1ff2ac98214856965ba6c6847180d7/19660828b973ffb9522daa1208caed35e77ed6980f3d4b51ca759fa268ae2046/small.avif",
           "width": 800
         }
       }
@@ -219,11 +289,25 @@
           "url": "/content/cms/media/video/concept-projects/0db5afe6153e453daae9a9abb0a1773c/0664b3dfff7e523b85cb22bfc29c39308a652a5b9381895b9b08abf99d1b8871/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 8989,
+          "url": "/content/cms/media/video/concept-projects/0db5afe6153e453daae9a9abb0a1773c/8602f0c249b43f2b1c0f7687ffbe06d6ddc46350e58e09dca287de4faaf2b43b/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 7510,
           "url": "/content/cms/media/video/concept-projects/0db5afe6153e453daae9a9abb0a1773c/67a6db67ca140951214b1338a975bb4c0915d01a826541ae447a20d8c2b93a80/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 5192,
+          "url": "/content/cms/media/video/concept-projects/0db5afe6153e453daae9a9abb0a1773c/c4d4a897d20d80cf9e145f85a870e390cced42534176a89161e92a66338be5cd/small.avif",
           "width": 800
         }
       }
@@ -240,11 +324,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/0dd7f2b63a4a4a88b23a9f16d8d5215f/27978afd0c0385ad23ab5361a2ffa3c26008afe097d100ab604b00f357796b9b/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 62113,
+          "url": "/content/cms/media/photo/living-the-dream-2026/0dd7f2b63a4a4a88b23a9f16d8d5215f/9bb0b2871c8a3e27181a1aa0507f2d16ae534aa4442da1ff1fe4711cb11bcac1/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 43802,
           "url": "/content/cms/media/photo/living-the-dream-2026/0dd7f2b63a4a4a88b23a9f16d8d5215f/6258a3c9d257b73db7722099917dc574d811a63b79552eb422f1cbf4455efe33/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 40433,
+          "url": "/content/cms/media/photo/living-the-dream-2026/0dd7f2b63a4a4a88b23a9f16d8d5215f/a1ae9046be92c3b236228ae3c06ee680bed54931f0d3369dc8d6ec49ec7f39a2/small.avif",
           "width": 533
         }
       }
@@ -261,11 +359,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/0ddf4c411e2d4b7bae2689f5b82433b8/8839891aff52fccb62e32eb23fa414fcf7966c6fdd5bc3a282beb317afcb0b80/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 42477,
+          "url": "/content/cms/media/photo/living-the-dream-2026/0ddf4c411e2d4b7bae2689f5b82433b8/6d8ec2b0591402c9aab358d3b68f04106c4601c5eaf7fcb775c7d3f7795bce32/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 32218,
           "url": "/content/cms/media/photo/living-the-dream-2026/0ddf4c411e2d4b7bae2689f5b82433b8/e8c1a72224e59d9f16c4a53bb44f162b37d28c31dd589f126228fb1f1d8273a8/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 27093,
+          "url": "/content/cms/media/photo/living-the-dream-2026/0ddf4c411e2d4b7bae2689f5b82433b8/c679a7a4b0d87b86acd25b89c3450b0115f8782dc4e4775295fbed6fa4565083/small.avif",
           "width": 533
         }
       }
@@ -282,11 +394,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/0fa973ec236f44c686d225b3182eafc4/b257f8b0ebdc6abcf6371598a7b9ce81d9f965ca389ce1b06b5445dc0d356c3e/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 48515,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/0fa973ec236f44c686d225b3182eafc4/ed994fc68066ee3d537c968c3f2d3685971db5969ffa402c1d968e94c8b81ca9/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 24126,
           "url": "/content/cms/media/photo/telethon-gaming-2025/0fa973ec236f44c686d225b3182eafc4/659f5e3c23ca7372c744ba19b2eae51b21875eaed84f49495a44d72e3ab18111/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 18204,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/0fa973ec236f44c686d225b3182eafc4/9999113f08467e649fdc006c21501f78a11f50574fcb3645b419f68573590553/small.avif",
           "width": 800
         }
       }
@@ -303,11 +429,25 @@
           "url": "/content/cms/media/photo/ewc-26/1142c25a7b1d4da2996fc520e4d938d9/031462745080af6d161bb0f1523707a59b187c5046eb1b5b5b3d21f8c273d116/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 66812,
+          "url": "/content/cms/media/photo/ewc-26/1142c25a7b1d4da2996fc520e4d938d9/9babd126cae2f076bebccc17dbbb1468c31802438db0ef1c9ee2aad17939a1db/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 38226,
           "url": "/content/cms/media/photo/ewc-26/1142c25a7b1d4da2996fc520e4d938d9/5985de9d497cc0097545db28ddf8264fe2ec0957c725d6e5c26669a64d82d5ce/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 29675,
+          "url": "/content/cms/media/photo/ewc-26/1142c25a7b1d4da2996fc520e4d938d9/a0b15cb0fdff3605a2e453352c76fb592bc06ed24eeb05db326612d26f6aa544/small.avif",
           "width": 800
         }
       }
@@ -324,11 +464,25 @@
           "url": "/content/cms/media/photo/ewc-26/1209a50a1cef44f7b8408f4731a066f6/9fd15bf8aa2cd11396bb37d48851770838534de0ddff47227e2af3047feae600/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 62853,
+          "url": "/content/cms/media/photo/ewc-26/1209a50a1cef44f7b8408f4731a066f6/007cadcbe00adc6fe81aa7ffe16b73e5ec3704ffcbc43a82b69790befc1bb33d/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 47854,
           "url": "/content/cms/media/photo/ewc-26/1209a50a1cef44f7b8408f4731a066f6/772343ff25ba9c5302c6a4e10603be24d3f2b5ec0c4ab6d2ddd1cfbe113e113b/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 42621,
+          "url": "/content/cms/media/photo/ewc-26/1209a50a1cef44f7b8408f4731a066f6/e9619b5918bfe671f4e74acd06d23bd888251552550f0c3066c569cb6c1194cf/small.avif",
           "width": 533
         }
       }
@@ -338,14 +492,59 @@
       "kind": "video",
       "projectId": null,
       "variants": {
+        "poster": {
+          "height": 900,
+          "mimeType": "image/webp",
+          "size": 36562,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/f228cd1493834baa457cf01e48275140dbf3604bf6c7b90c2addd04f8733b801/poster.webp",
+          "width": 1600
+        },
+        "posterAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 19893,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/6a39146c7fc0bde7f72bbf961ebda76c9bc69a2788020e63a2998c20d9dddb2b/poster.avif",
+          "width": 1600
+        },
         "video": {
+          "codec": "h264",
           "duration": 39.08,
           "fps": 25,
           "height": 900,
           "mimeType": "video/mp4",
-          "size": 13045193,
-          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/a47ff376b0b3638c2cf826efc9e851df6338c5363b57136c5a5c4f6dd56f3f18/video.mp4",
+          "size": 11728897,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/b3b3e827edfb8e259eef7fb6ad674a4b7a57ea0ca7d5aada8dd5a0c135ee8b2d/video.mp4",
           "width": 1600
+        },
+        "video720": {
+          "codec": "h264",
+          "duration": 39.08,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 7024062,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/f0c4592d85d2c993e6532e7091cef0adaf60b33be1c811c17fed5d1cc7dd7e8c/video720.mp4",
+          "width": 1280
+        },
+        "videoAv1": {
+          "codec": "av1",
+          "duration": 39.08,
+          "fps": 25,
+          "height": 900,
+          "mimeType": "video/mp4",
+          "size": 6323419,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/523a76a8d23c4ffca7a4bde5d3be8c4f1643d37e4ac8ccbdbb61cd2770916ee4/videoAv1.mp4",
+          "width": 1600
+        },
+        "videoAv1720": {
+          "codec": "av1",
+          "duration": 39.08,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 4095072,
+          "url": "/content/cms/media/video/sameztwitch/121b2c12336b460abfd1b08f30ef7b1c/027b78ce455ae02a63ce896e2f8df9e0c5b8444ada2fec5806259518bac8f81d/videoAv1720.mp4",
+          "width": 1280
         }
       }
     },
@@ -361,11 +560,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/139519c8bb2645dab8f561bd01ce9af8/7ad2ee72f081e96372fdeebee7b6cce1d09a2fd6010afa050c09976a32eae54c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 268432,
+          "url": "/content/cms/media/photo/living-the-dream-2026/139519c8bb2645dab8f561bd01ce9af8/10b55b024572a790e5ece0c452ccccd47c621b6d866b199a57310f2449dd1e99/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 102952,
           "url": "/content/cms/media/photo/living-the-dream-2026/139519c8bb2645dab8f561bd01ce9af8/a50e30610b0aa840b9045f4e4a28a3934fdeb6c48e647aad5a70344112bc483f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 94033,
+          "url": "/content/cms/media/photo/living-the-dream-2026/139519c8bb2645dab8f561bd01ce9af8/67890199c799f6ddfc8db1bace7c138f3d793a082aa19d08b8812a645d22edca/small.avif",
           "width": 800
         }
       }
@@ -382,11 +595,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/1568f3e299974781ab82410c7ddf4c0c/b33e1618881d202c1e7f8aae3f47e2918b76deefa6166399272a303de6296309/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 45017,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/1568f3e299974781ab82410c7ddf4c0c/15c0834ba39522a89a1045c8adaee490880d506c14f6c19fe74f64893a1c0076/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 33716,
           "url": "/content/cms/media/photo/telethon-gaming-2025/1568f3e299974781ab82410c7ddf4c0c/07d12882249f4693f11b1a4563eb55c06b9ec3fc49f50a3a1c3e52d30ed22bca/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 29882,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/1568f3e299974781ab82410c7ddf4c0c/f4dc32a4b62b235898ff359895e119ded220d173d4acc48897c035d4423a42f1/small.avif",
           "width": 533
         }
       }
@@ -403,11 +630,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/163c5ef149794bc29d93eb0f1d0a7b2e/586c7f1188f99d5d06d3ba1bb9d373fb6dcf653aa288c335ab4d447e527d8127/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 106612,
+          "url": "/content/cms/media/photo/rlcs-paris-major/163c5ef149794bc29d93eb0f1d0a7b2e/fe1bf91220d3c84cfe23d10d8953466266731d0d1b70cdeb7bacc7acd80ea884/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 55300,
           "url": "/content/cms/media/photo/rlcs-paris-major/163c5ef149794bc29d93eb0f1d0a7b2e/b4b1f605bf7e2fe645e48c470460b327d626ebe03aad44da7a35df26c9e1629a/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 43684,
+          "url": "/content/cms/media/photo/rlcs-paris-major/163c5ef149794bc29d93eb0f1d0a7b2e/0e148aef96d18ced714d220e5125b57c4c277cd0a5f23e53add306f1b5c0d159/small.avif",
           "width": 800
         }
       }
@@ -424,11 +665,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/1adc112b180b4854881664dff14e034e/1ca8d90be3fa6a5e0a390063cb6d401ff50a540c515246fbbbf454af8a244be1/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 67263,
+          "url": "/content/cms/media/photo/living-the-dream-2026/1adc112b180b4854881664dff14e034e/a2d2555bb66c5301c6cefa87f1c867c8d7e582ea295383dbc282db670280fabb/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 48300,
           "url": "/content/cms/media/photo/living-the-dream-2026/1adc112b180b4854881664dff14e034e/a099fda5da6303d9d5eab5cc47d17e3dd484d128c24832282b5d5679db05b218/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 44311,
+          "url": "/content/cms/media/photo/living-the-dream-2026/1adc112b180b4854881664dff14e034e/cc2377eba28fa12f8f92d1056cfbcdbde6b49e9adc00030f08b619f16843f710/small.avif",
           "width": 533
         }
       }
@@ -438,14 +693,59 @@
       "kind": "video",
       "projectId": null,
       "variants": {
+        "poster": {
+          "height": 900,
+          "mimeType": "image/webp",
+          "size": 32194,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/12a9cff2dbcc856c0501564254d10caf7a4c415fc874878d9989ea617ec05846/poster.webp",
+          "width": 1600
+        },
+        "posterAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 32678,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/ae46cd78246541b60f05ed736bd72cbcfe8f2ff0e707932346545222b2b8bff3/poster.avif",
+          "width": 1600
+        },
         "video": {
+          "codec": "h264",
           "duration": 30.6,
           "fps": 25,
           "height": 900,
           "mimeType": "video/mp4",
-          "size": 7704965,
-          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/0d9dd8e543d209197cc33ae4ed974c78b35ca65bbb6a4fd640e13773ec6ed23e/video.mp4",
+          "size": 6786073,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/338a54753a2c4340ef5e9e945d02d3f9f4b7ca35b8ebf123974778e6e3da9fb4/video.mp4",
           "width": 1600
+        },
+        "video720": {
+          "codec": "h264",
+          "duration": 30.6,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 3512044,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/1cf233fb52c7fa7355114a2190d47d365f356cbefe3cb7a1bf30660fde8b9132/video720.mp4",
+          "width": 1280
+        },
+        "videoAv1": {
+          "codec": "av1",
+          "duration": 30.6,
+          "fps": 25,
+          "height": 900,
+          "mimeType": "video/mp4",
+          "size": 5509910,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/858c388f01d3fd0e99ce49edb3aeddfd7966abcddbe647c9855ba9ad61ff7685/videoAv1.mp4",
+          "width": 1600
+        },
+        "videoAv1720": {
+          "codec": "av1",
+          "duration": 30.6,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 2731833,
+          "url": "/content/cms/media/video/mcskyz-hvf/1d182e74094147508827f2b2f5604c0f/c3ee63f746c065c7cde024677cf04ed123522a60457c20b5a80d2800b2f5d8a2/videoAv1720.mp4",
+          "width": 1280
         }
       }
     },
@@ -461,11 +761,25 @@
           "url": "/content/cms/media/photo/ewc-26/1f54c362404c42ec865080bbbcdfce4f/09af8f8d37230adf094aaaec6b819fa9ec6cd991c5eaafc5bda73f6740d3bb00/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 68688,
+          "url": "/content/cms/media/photo/ewc-26/1f54c362404c42ec865080bbbcdfce4f/e659c7b96a0f4f775c0874571cf0d1e6dedd78b331bbc31beeef7de54d98a422/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 31510,
           "url": "/content/cms/media/photo/ewc-26/1f54c362404c42ec865080bbbcdfce4f/7f5c038db475329fb25f0536b32c9370aa9b5e9a9a789efdccbe661c0a1bd9f1/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 25239,
+          "url": "/content/cms/media/photo/ewc-26/1f54c362404c42ec865080bbbcdfce4f/2cf5c1368591767777de05217bfd30df7dc949e32321a551238372cc234639b6/small.avif",
           "width": 800
         }
       }
@@ -482,11 +796,25 @@
           "url": "/content/cms/media/photo/ewc-26/1fdade1de6c74ddb8d5cffe6e158b606/a172e57696fdb5841deeead2cde410b54f642d5dfcabe0fae75251de55804ef8/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 44876,
+          "url": "/content/cms/media/photo/ewc-26/1fdade1de6c74ddb8d5cffe6e158b606/2aa04ba0241e6ababc1a72694a495200e28f07c9c6db21fd0afc5f06dafebb20/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 36170,
           "url": "/content/cms/media/photo/ewc-26/1fdade1de6c74ddb8d5cffe6e158b606/8aa04a56347cca62a3c53fedef13850099de0b13233649655cac4d2614b96b80/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 29372,
+          "url": "/content/cms/media/photo/ewc-26/1fdade1de6c74ddb8d5cffe6e158b606/01160f8263bcd80489e4996f5a84a745d12b1008a05ec67ae6ccf01dc667a307/small.avif",
           "width": 533
         }
       }
@@ -503,11 +831,25 @@
           "url": "/content/cms/media/photo/ewc-26/202bac458a014580bed43fd78e9eb2a6/8eeceabba563f17b04ede4e2c11af8662e9854d1f0c351aba243b3e8a7c66d70/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 105740,
+          "url": "/content/cms/media/photo/ewc-26/202bac458a014580bed43fd78e9eb2a6/8f4ea076ff48468c22efb1aa5b3c83d52e955e9a758760059865f07a34d9d6a6/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 38868,
           "url": "/content/cms/media/photo/ewc-26/202bac458a014580bed43fd78e9eb2a6/159daf5d03f2a7ae59c3457d4d68118e61da301ad5eae6c0377d19bc2737c0c1/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 31838,
+          "url": "/content/cms/media/photo/ewc-26/202bac458a014580bed43fd78e9eb2a6/59daeecfc2cce1f06033ccd0ffe2fef859b86c834e517d4a5950ac6ad42fc430/small.avif",
           "width": 800
         }
       }
@@ -524,11 +866,25 @@
           "url": "/content/cms/media/video/concept-projects/21326e9b05eb4a5db380321812882c0f/d2e6970b3d426d4d5263aac1decd3b6c79d6f5f905afcee1621a3210ea9bf324/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 38064,
+          "url": "/content/cms/media/video/concept-projects/21326e9b05eb4a5db380321812882c0f/df1f6d5560845fa15528670dcff00ae1c2baebe59ff8ad8785ddf604d531466f/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 21474,
           "url": "/content/cms/media/video/concept-projects/21326e9b05eb4a5db380321812882c0f/68fc6a104b4c2aa63b5553ea98225ffa28194a6ae6d9dfc7cd7d3d8c9ccb25fc/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 18057,
+          "url": "/content/cms/media/video/concept-projects/21326e9b05eb4a5db380321812882c0f/c555d44e2eb2e7d0c60f0ea821222c2293e7c15d1745578cf2c9fe2fee70f59b/small.avif",
           "width": 800
         }
       }
@@ -545,11 +901,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/22b9b10f52794ce392e298efb54d0b3d/b43e1e06d43839eb0ad93c8b39a210ad87f3a8f78a320284a98f39c9d3a7d56f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 115529,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/22b9b10f52794ce392e298efb54d0b3d/5e715a7fadb23913e376e98a533b5dcbde508b246e4223e73bbe1ddf67ef2196/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 40492,
           "url": "/content/cms/media/photo/telethon-gaming-2025/22b9b10f52794ce392e298efb54d0b3d/13437e19768cb866471190918623b2293799181f501be5d3a44860759052e2ea/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 34252,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/22b9b10f52794ce392e298efb54d0b3d/386624c72959a566438aec147c09d265f73f71d1458d18929f73176d11590521/small.avif",
           "width": 800
         }
       }
@@ -566,11 +936,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/27213b3220f042c384cc0a358dd28653/77cd1f83b61e6843fd1693401a91fb4c2a77919e0c872dea8ec32a21833dd79c/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 49374,
+          "url": "/content/cms/media/photo/rlcs-paris-major/27213b3220f042c384cc0a358dd28653/3bbe583ccda988885df9218d31213a66cc2a6342c62b0580e6fc90a2024c78f4/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 38808,
           "url": "/content/cms/media/photo/rlcs-paris-major/27213b3220f042c384cc0a358dd28653/25e67ba532bd3152019333ab01c04e4cc1d3a977eead50ad24c394914d6b8939/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 30723,
+          "url": "/content/cms/media/photo/rlcs-paris-major/27213b3220f042c384cc0a358dd28653/1fcd645a7ce4dce1eb3bf58e827ab1247af11c0597fd63da79ebd89fd95aef0d/small.avif",
           "width": 533
         }
       }
@@ -587,11 +971,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/2768338d02ae4a6ca6561d846c779842/5696fe823d5b52e01eb43f63bfcf745a2bc7e51d4b58e0f027fda3060ab4c242/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 51232,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/2768338d02ae4a6ca6561d846c779842/09575e3d6405a8cc2ddb95c47e778a95be4dd9a47ee8dcc201e17edeb9b7a576/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 41896,
           "url": "/content/cms/media/photo/telethon-gaming-2025/2768338d02ae4a6ca6561d846c779842/fe7ab8f4598ef4865be75ca891e56ef955e3f1bf50f7293309a0b478745aa65f/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 33818,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/2768338d02ae4a6ca6561d846c779842/8b0b1ac3706a39efa0bb5368c3bd99cc94d540454719dd57bf3a4b24d9b79c1d/small.avif",
           "width": 533
         }
       }
@@ -608,11 +1006,25 @@
           "url": "/content/cms/media/photo/ewc-26/29891c6562b14829836c94fa4f078eb5/3b9f4c8c5818dde8d04d223ec9966b56e5442a0cbd21c74ed846c43b416869d3/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 53980,
+          "url": "/content/cms/media/photo/ewc-26/29891c6562b14829836c94fa4f078eb5/a1644d0dd63ced345f9f99ca2a3fc530fdb4d053614569cdb66af1a527a2ba7f/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 21130,
           "url": "/content/cms/media/photo/ewc-26/29891c6562b14829836c94fa4f078eb5/3db35682c9f806095f45f85aa879da0d471124341b8d77c5fdfc93bfaa35d5fa/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 18669,
+          "url": "/content/cms/media/photo/ewc-26/29891c6562b14829836c94fa4f078eb5/ba91df300723f0612be614385d5127b30df55538cbb55d1ddf1086b1508a5716/small.avif",
           "width": 800
         }
       }
@@ -629,11 +1041,25 @@
           "url": "/content/cms/media/photo/ewc-26/2a04ff7608a64653ac6f1abb81cab613/7a7d454a299ccb10f70cbd7611ca63b95f88ae0db25262d974c0f2f373642c5e/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 61917,
+          "url": "/content/cms/media/photo/ewc-26/2a04ff7608a64653ac6f1abb81cab613/77176414c0a12ba4cea7bdd52f20b30f4e62fef22f8e6b1a077ef4e40dd9c3c0/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 52622,
           "url": "/content/cms/media/photo/ewc-26/2a04ff7608a64653ac6f1abb81cab613/fc34687efb08c1955c37038ec74b0668ce2eca60412c2f363013dad6176b6636/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 43593,
+          "url": "/content/cms/media/photo/ewc-26/2a04ff7608a64653ac6f1abb81cab613/b30bbe9b75db048580b48f1450baab9a16b7d5b969c9fd5d45ff59669eae016d/small.avif",
           "width": 533
         }
       }
@@ -650,11 +1076,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/2a477f6ade5643f5b3f69a9bef0959ed/29f467cafedf05c8935e3829e31c9fd9eba000ba47b1d1edb6614fce58e454d3/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 82145,
+          "url": "/content/cms/media/photo/rlcs-paris-major/2a477f6ade5643f5b3f69a9bef0959ed/3c04687e5304aa92cf3b896c198ab0c8c1bfacaf65c126f3b4170608888fa1ff/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 37160,
           "url": "/content/cms/media/photo/rlcs-paris-major/2a477f6ade5643f5b3f69a9bef0959ed/4c8cacb436a4c7d84cda9693a5a6519521e184a9d6e46209abbb815c2e1fdcb8/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 29008,
+          "url": "/content/cms/media/photo/rlcs-paris-major/2a477f6ade5643f5b3f69a9bef0959ed/f74259791527ec23110f55ca05d7d98490350f35af7cd3d9ce05131ea4f489d7/small.avif",
           "width": 800
         }
       }
@@ -671,11 +1111,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/2b673c0b275c46eba36e3bce0188008a/1d1f9cef0e09b784d87580b9520eb1ec1b283b0a82546bb884d153f53de8c0d3/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 74535,
+          "url": "/content/cms/media/photo/living-the-dream-2026/2b673c0b275c46eba36e3bce0188008a/97d48f57db2cdc0c979efa876ce6466f91e3bda92f6ad0fade63f036ff1085ac/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 55168,
           "url": "/content/cms/media/photo/living-the-dream-2026/2b673c0b275c46eba36e3bce0188008a/f3fdffc8cb89de493969a6db908b87f84dbeda9c873f9ad6a5e7333e5d466ec8/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 49995,
+          "url": "/content/cms/media/photo/living-the-dream-2026/2b673c0b275c46eba36e3bce0188008a/3ac2aca8871d2d125861648728546f81b65ea72c0906230454bb3823d85456d0/small.avif",
           "width": 533
         }
       }
@@ -692,11 +1146,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/2c163435982e4d2e9a1de429827dcc69/c5ea6aba1225e4a94519cc5a3c101862bb911a6ee3bd6a4886a0d9630268646f/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 31245,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/2c163435982e4d2e9a1de429827dcc69/11817d79cc37af56cbc592f737c0bd388ab3e314cb472297cd404f632d166f0e/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 28352,
           "url": "/content/cms/media/photo/telethon-gaming-2025/2c163435982e4d2e9a1de429827dcc69/9aa5d6b06b4b6230fe439ca157525603821468f0f3eeab14ea4799a9a024d77d/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 21977,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/2c163435982e4d2e9a1de429827dcc69/c69b29d0c9c0093b340309fad7b497a8bcd54cb1f1a397ca1432ca91dc7f7f36/small.avif",
           "width": 533
         }
       }
@@ -713,11 +1181,25 @@
           "url": "/content/cms/media/photo/ewc-26/2d6095bcc2594e9c97b66602e299a00a/fb89294db8665e13208dd72d1a717c9eaed81aa2a36db8bcdde068531cde30cf/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 68368,
+          "url": "/content/cms/media/photo/ewc-26/2d6095bcc2594e9c97b66602e299a00a/6a6525b259366f9c1553b1702bca4cf1adf7d7d5a66dc2e265a4a119f74f3c39/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 37020,
           "url": "/content/cms/media/photo/ewc-26/2d6095bcc2594e9c97b66602e299a00a/d40391ccb47750804d79d7de03e88748c5e949b93ba280eb2c408234d3cb2a6b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 27823,
+          "url": "/content/cms/media/photo/ewc-26/2d6095bcc2594e9c97b66602e299a00a/43ef32ed8f10d9e57699c5293c42a1a60f197523dcd143e9058dcdbf38689909/small.avif",
           "width": 800
         }
       }
@@ -734,11 +1216,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/3281a434498d48ffa63a8cb47bfabc61/4e90775bd340ca156083f2f24b0b23aa58701422e408dc0c0f6e895506a7639c/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 38330,
+          "url": "/content/cms/media/photo/rlcs-paris-major/3281a434498d48ffa63a8cb47bfabc61/cf7fbd4fe6fc962f9ffaacd39712d6c834c5a6a426b078fe263ecf968584d801/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 39888,
           "url": "/content/cms/media/photo/rlcs-paris-major/3281a434498d48ffa63a8cb47bfabc61/4e268be221a2ec0f78947536b23cfdae8f439ac48ae81efe1875423b3a2eaa39/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 27779,
+          "url": "/content/cms/media/photo/rlcs-paris-major/3281a434498d48ffa63a8cb47bfabc61/740f1aa82419e5898e2d32e6a2745e5e947e70afbbcdd9708a1ca971946013ce/small.avif",
           "width": 533
         }
       }
@@ -755,11 +1251,25 @@
           "url": "/content/cms/media/photo/ewc-26/3306b4974384446dbb57b53f064ceb54/3b2ff4851b699c3565038c0e3c6ed89d9727e19c23fb882a6b4ac43db11e57af/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 68883,
+          "url": "/content/cms/media/photo/ewc-26/3306b4974384446dbb57b53f064ceb54/750de6c4a258cb4d26b8b207c8dd0c7f99c71cdb731aaf5a6eac75cce3afeae5/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 50880,
           "url": "/content/cms/media/photo/ewc-26/3306b4974384446dbb57b53f064ceb54/e5c71ddfb17f2037595fe5cd07198ad5a7cffcf417eeb4bf1e755a0ac6fc877a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 42303,
+          "url": "/content/cms/media/photo/ewc-26/3306b4974384446dbb57b53f064ceb54/a731019a51e02b51c2cac3a34634b8ba65993448135b88cce0b86a3bfe652ef9/small.avif",
           "width": 533
         }
       }
@@ -776,11 +1286,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/3442a7c0f6ab470c901b57ae001bd4eb/d4510ba304f6c157722ad96da18ecf9ad97d0122eab0857f002a7f207491a14b/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 41022,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/3442a7c0f6ab470c901b57ae001bd4eb/99a25b3029a1bfcdffedaed92edfc3bd807c49310cd25f28e299feefe4751dee/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 32520,
           "url": "/content/cms/media/photo/telethon-gaming-2025/3442a7c0f6ab470c901b57ae001bd4eb/f21c3b03ee19958801f88d7d13fc2eeb848b7b83cfef796515aa6c07c39ad47c/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 26853,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/3442a7c0f6ab470c901b57ae001bd4eb/c698238e798c777d4a0739b273970d6d746e03a80784b42ad9774141584605a5/small.avif",
           "width": 533
         }
       }
@@ -797,11 +1321,25 @@
           "url": "/content/cms/media/photo/ewc-26/387a53ad2b544dedb46679e20906b54b/dfb906d83d60f8a7720aa13b02d438150bcbe2281ee615e862a9d947f4623185/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 79867,
+          "url": "/content/cms/media/photo/ewc-26/387a53ad2b544dedb46679e20906b54b/1c7b5e891bd08cd44cf555dfd78442ce21ef9b3fd07b6b9cecb0ae6c47bb06e9/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 41892,
           "url": "/content/cms/media/photo/ewc-26/387a53ad2b544dedb46679e20906b54b/eb364eb68c0bc088774b58fbd99cd6bb44d064ab876e7cc279c0fc9461d65b0d/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 33941,
+          "url": "/content/cms/media/photo/ewc-26/387a53ad2b544dedb46679e20906b54b/43747a0eb06e57d790b3dd04bacf77aeece1037795eab64f0b9363d2e23830e9/small.avif",
           "width": 800
         }
       }
@@ -818,11 +1356,25 @@
           "url": "/content/cms/media/photo/ewc-26/38e55021938b423e8cd12bb4eb70d42d/90f1cfc88a325dd7a15b66f0006ab8946ef4ee16947682837300ee1f0daf442c/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 56954,
+          "url": "/content/cms/media/photo/ewc-26/38e55021938b423e8cd12bb4eb70d42d/c73c1a28991537ec2043352effee51bfe96606bb46121a1a516cee11f2b7dddb/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 44426,
           "url": "/content/cms/media/photo/ewc-26/38e55021938b423e8cd12bb4eb70d42d/be31b57b86f7fe9d4c854eced63e9d0e5b6a1510fb9a5faa83ed698c84c3452d/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 37989,
+          "url": "/content/cms/media/photo/ewc-26/38e55021938b423e8cd12bb4eb70d42d/286b8a97d8f125c8eec55db6a5bb320561b6ae4e932f848d6100ae0eeee096ff/small.avif",
           "width": 533
         }
       }
@@ -839,11 +1391,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/396c0c4ac94c48a5b9f6f3ab772fe1f6/4f659347be2a4378b0768d93458569308cdc4d52fd2a9aeaa8fca1b259ae0e06/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 77728,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/396c0c4ac94c48a5b9f6f3ab772fe1f6/63f663d1028ac4ef5bcfc026051ca951718f359a26aae5cc085793c2b354c40d/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 45298,
           "url": "/content/cms/media/photo/telethon-gaming-2025/396c0c4ac94c48a5b9f6f3ab772fe1f6/0d92613154beb84f1c826a1293d275a6bd458a64d073937535dbfb3cc963daea/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 36972,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/396c0c4ac94c48a5b9f6f3ab772fe1f6/f9dbc4bf350e56671f7ac38a0a7c4ab0cb34e31d78d9ed670c6449559016af23/small.avif",
           "width": 800
         }
       }
@@ -860,11 +1426,25 @@
           "url": "/content/cms/media/photo/ewc-26/3b30992281654cc487076c46143a3e61/71df2aeecce0238f98bf93d27fd2ce645526abfb9d80e43c96b332141bf2fe13/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 145148,
+          "url": "/content/cms/media/photo/ewc-26/3b30992281654cc487076c46143a3e61/32c5fe92cadd8cd4ee0ccf66a0450c023105a5f230701d7549cbad6087b7ef85/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 58366,
           "url": "/content/cms/media/photo/ewc-26/3b30992281654cc487076c46143a3e61/58faca6c7092acd1701f1de06b5c553780213028cbd1c663d1b309b107e4b1da/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 48741,
+          "url": "/content/cms/media/photo/ewc-26/3b30992281654cc487076c46143a3e61/1fd810393f2b88053d0608c2e10cfa3beff11364ea43b102eacbe7536760dd98/small.avif",
           "width": 800
         }
       }
@@ -881,11 +1461,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/3b7d128e035444d1898d94d8347319b5/b87f44f16071fbe327ac7b08b4d6eeb615677d41f0e5fac7a8f26bf1c987ccc1/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 32490,
+          "url": "/content/cms/media/photo/living-the-dream-2026/3b7d128e035444d1898d94d8347319b5/936e81b134a16024b0d459c130fa33e555a354d0fcd10a47bb60c2cf5d18b3c2/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 31484,
           "url": "/content/cms/media/photo/living-the-dream-2026/3b7d128e035444d1898d94d8347319b5/21d4a14a430c3f6a0dbc842e54929ccd13e51cef7713051b425855148cde651f/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 22331,
+          "url": "/content/cms/media/photo/living-the-dream-2026/3b7d128e035444d1898d94d8347319b5/7eed96ef5992e612d74fe935d18e900fa5e93355a488b4bf41ecf76c495954ba/small.avif",
           "width": 533
         }
       }
@@ -902,11 +1496,25 @@
           "url": "/content/cms/media/video/sameztwitch/3bc70b7928a541ccb9942c33cf749df3/04e61dae859a5090b954f43592719046d8458c89cda593f7dffd34c9e8c463a8/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 24033,
+          "url": "/content/cms/media/video/sameztwitch/3bc70b7928a541ccb9942c33cf749df3/f7d51420c25a459787923376301fb57ec72a83917a3abb9b059646f8b0806fb7/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 17686,
           "url": "/content/cms/media/video/sameztwitch/3bc70b7928a541ccb9942c33cf749df3/4df32c37a7523c4544c6f79a6e14a8e14835f79eb0268274b2f9252c95dc04fc/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 13066,
+          "url": "/content/cms/media/video/sameztwitch/3bc70b7928a541ccb9942c33cf749df3/adc9a1d62525161ccd23f1f3cf79344a6b423bdb83955bc20b9c6e60747516de/small.avif",
           "width": 800
         }
       }
@@ -923,11 +1531,25 @@
           "url": "/content/cms/media/photo/ewc-26/3c61dfa40d114db8ab1118995a9e1840/17e8aee163045b89a3b7a456f379ee82bbadf91ad6c332cbde26343426e6e0e2/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57927,
+          "url": "/content/cms/media/photo/ewc-26/3c61dfa40d114db8ab1118995a9e1840/a17cb79966a8fb58d176010420402d75141e73fe39da8e1ccdfe84288dab38c1/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 44396,
           "url": "/content/cms/media/photo/ewc-26/3c61dfa40d114db8ab1118995a9e1840/83d3bf42012896a388c541d5c24fbbfac7a523365502a22cfad273eebca2d230/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36778,
+          "url": "/content/cms/media/photo/ewc-26/3c61dfa40d114db8ab1118995a9e1840/62f344434e75eb8a5fcf0a1c078d603f2ca8c21793344545b3b772756f9ca608/small.avif",
           "width": 533
         }
       }
@@ -944,11 +1566,25 @@
           "url": "/content/cms/media/photo/ewc-26/40bd96834f9c44b3903155912eb47fa0/09df6697b604be8e843592868266c6fd82c2493c959477fc1599fc4792cd7b9d/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 20736,
+          "url": "/content/cms/media/photo/ewc-26/40bd96834f9c44b3903155912eb47fa0/c7ea22496be570eb165c05567ecee919b950a60ab9ba530849d1bd37dc040a08/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 19230,
           "url": "/content/cms/media/photo/ewc-26/40bd96834f9c44b3903155912eb47fa0/e126e47873d6ff521d44708db4c7baa9d15ca3105305ef56b8fabe490ff2096a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 13986,
+          "url": "/content/cms/media/photo/ewc-26/40bd96834f9c44b3903155912eb47fa0/f8c5cfe1e94cd2e0470b2b23daaea1bab84843c211aa26ed123aa7328daf0e36/small.avif",
           "width": 533
         }
       }
@@ -965,11 +1601,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/41970d622b62440e899059035545c7e8/2ca83c5cf6998f6e75b607a8c7e3e951e2008b5954b6e488e5f50550fcb87a2a/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 169682,
+          "url": "/content/cms/media/photo/rlcs-paris-major/41970d622b62440e899059035545c7e8/90fa392566695bbf0d9d03f170942ec0b32377ec5ef2f3ac28e3dd934c6e39e8/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 81146,
           "url": "/content/cms/media/photo/rlcs-paris-major/41970d622b62440e899059035545c7e8/ce1013debeb747cc6044fcc21637ad2b5b421de52f6db3a109e2991c0f23cfb5/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 73715,
+          "url": "/content/cms/media/photo/rlcs-paris-major/41970d622b62440e899059035545c7e8/20e3b5d84999dfe25ef38591155af8d18c1e1aee2398bb07badb668b84e357ab/small.avif",
           "width": 800
         }
       }
@@ -986,11 +1636,25 @@
           "url": "/content/cms/media/photo/ewc-26/41f41b825da8463ebd4dabe686b27fd8/4f0d2765d030ce96d92f5dbc7b39fb054f4ee1a935e361fe36823db74335151f/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 48627,
+          "url": "/content/cms/media/photo/ewc-26/41f41b825da8463ebd4dabe686b27fd8/fb76f93f3c5ccd11a0556ba9944b6891d9dab53c4aafba67415a64ad12106321/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 41328,
           "url": "/content/cms/media/photo/ewc-26/41f41b825da8463ebd4dabe686b27fd8/4fbad480adc9ecab0be80b5e7134934ff63700224065e1d077833396916130d6/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 33496,
+          "url": "/content/cms/media/photo/ewc-26/41f41b825da8463ebd4dabe686b27fd8/de7b85e51e91377dbde13b51c157aa88b010874bb0b0070b169147297b0f2410/small.avif",
           "width": 533
         }
       }
@@ -1007,11 +1671,25 @@
           "url": "/content/cms/media/video/sameztwitch/439a1cd78b3a48598b5d45ef7c306d17/0f5f7ece93dfedc897557bd549a60ddca483867699a9394802bde061e3cb3f91/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 32614,
+          "url": "/content/cms/media/video/sameztwitch/439a1cd78b3a48598b5d45ef7c306d17/c3d5ddc7629fbc2523cac615be0a671e72ec80da3b2f79ea73b4933d67a2e4f0/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 18306,
           "url": "/content/cms/media/video/sameztwitch/439a1cd78b3a48598b5d45ef7c306d17/bca2c2240c19e5a43b4a9fce8656d4668146428a43ead8fdae38a9f297562385/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 14203,
+          "url": "/content/cms/media/video/sameztwitch/439a1cd78b3a48598b5d45ef7c306d17/8207e6d155f01c9ce394023d0fca354eafbde1cafc55720c00cef64a27b8981e/small.avif",
           "width": 800
         }
       }
@@ -1028,11 +1706,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/440c7912d8dc46648d59a71adab903dc/156f3df10126661710d72a09db0f98e9f17d562cfff1448a5f60ce78f5ce808c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 48838,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/440c7912d8dc46648d59a71adab903dc/49366425cfb6a6a060adf84967310d8bdc300b89d0a348c40b2aa8cf9566c4ac/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 28322,
           "url": "/content/cms/media/photo/telethon-gaming-2025/440c7912d8dc46648d59a71adab903dc/e1766a3e339476615354d3ca61129a3f6f5f568effea1c0b789d3f60df7356bd/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 21363,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/440c7912d8dc46648d59a71adab903dc/88c6a1eae949c48625d4c8c581e503fe0d6e87d9f71c5beeb3161d0909aa2452/small.avif",
           "width": 800
         }
       }
@@ -1049,11 +1741,25 @@
           "url": "/content/cms/media/photo/ewc-26/44670328dd81440caae046fa8c497686/c7124f0e2d6a6b314a9d227c8b4184bdc6518556655176b8aa8c27bf9004024f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 120962,
+          "url": "/content/cms/media/photo/ewc-26/44670328dd81440caae046fa8c497686/8d5dbca4498e44d90162f05b8c0624d74a630c8a623a89d40b6cd274f4f5dddc/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 54384,
           "url": "/content/cms/media/photo/ewc-26/44670328dd81440caae046fa8c497686/963c084c10d7df8d8433cae1c89d58ab9a69a6596b4ecb3b84223d0ed476235c/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 46568,
+          "url": "/content/cms/media/photo/ewc-26/44670328dd81440caae046fa8c497686/80873c25cb47845156b2ff1512ca45c06730b6465970566eb672bbbf4cdaeda3/small.avif",
           "width": 800
         }
       }
@@ -1070,11 +1776,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/45cb0dd89619460f8c92eacbaa8775ee/461afb7c9eea97dbb8dd33ca8e10374635a52a611bce07b4b80ce31f170d52b4/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 104994,
+          "url": "/content/cms/media/photo/living-the-dream-2026/45cb0dd89619460f8c92eacbaa8775ee/f0bf59557184c147a6dafd3969f40f5ed9505d42f2790f598abbcdbf44d2104d/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 38158,
           "url": "/content/cms/media/photo/living-the-dream-2026/45cb0dd89619460f8c92eacbaa8775ee/0bc4649792f122a9d694ac3658b7bee81b0d37de23ed3c4244560bbabf2d1e1e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 35121,
+          "url": "/content/cms/media/photo/living-the-dream-2026/45cb0dd89619460f8c92eacbaa8775ee/ac35594975ecaea0cb50db6a24ef501601939407e2d9a06258f2cc599b6a3d66/small.avif",
           "width": 800
         }
       }
@@ -1091,11 +1811,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/46b34a505efc493b893cad01bcd47c76/0f7c5503a54aea199f94239f294cd7daabe286741bddbd17356e4fa19abefb0f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 81833,
+          "url": "/content/cms/media/photo/living-the-dream-2026/46b34a505efc493b893cad01bcd47c76/fc9993786e2b4d090ccbe01379d0dc3a7edb3008b5f6f80fc86353769e40a822/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 32292,
           "url": "/content/cms/media/photo/living-the-dream-2026/46b34a505efc493b893cad01bcd47c76/d14e64b791918a13be826e28bc9964678d9f86f2ede6cd6214de966d26b340a0/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 27221,
+          "url": "/content/cms/media/photo/living-the-dream-2026/46b34a505efc493b893cad01bcd47c76/3cdca3803f71a38cc03675438d9b1c0b5e62e45733d626b2644d033f6169e0b3/small.avif",
           "width": 800
         }
       }
@@ -1112,11 +1846,25 @@
           "url": "/content/cms/media/photo/ewc-26/4a8cedf57afb48f28f8fb348d160f9f1/b6cae16f195ffe46e4e435d67840e6ac3e712edcdfd1b1ce86ae83f16e9911d5/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 53781,
+          "url": "/content/cms/media/photo/ewc-26/4a8cedf57afb48f28f8fb348d160f9f1/003197dfbf792a178c8184bfd44bfd7cf6095280aa850d7aaa7d424c20a28f82/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 47556,
           "url": "/content/cms/media/photo/ewc-26/4a8cedf57afb48f28f8fb348d160f9f1/89e71340666308633afad0811c1a7f94fb8983c60a49f27979311b6c04d73352/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 37671,
+          "url": "/content/cms/media/photo/ewc-26/4a8cedf57afb48f28f8fb348d160f9f1/763ef6c999fc91c309d2c215246bf523f7b00b07b14e5a3bc6bb91bc433fd0db/small.avif",
           "width": 533
         }
       }
@@ -1133,11 +1881,25 @@
           "url": "/content/cms/media/photo/ewc-26/4b590005dc644721b92a3383c18fef94/041291829479602d9265436c7437d3462558691d145d5411a34e9d9cafe1451b/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 63393,
+          "url": "/content/cms/media/photo/ewc-26/4b590005dc644721b92a3383c18fef94/87971b20c59544fe96586c68f435cb0872dd3183186fee52fcae872a8c5e03b1/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 34018,
           "url": "/content/cms/media/photo/ewc-26/4b590005dc644721b92a3383c18fef94/e50502aec68c475c0b85240b06f6579dd71a4d2e23f40dd2be29dcf7294a21f3/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 27486,
+          "url": "/content/cms/media/photo/ewc-26/4b590005dc644721b92a3383c18fef94/2f6ccec81c9c3e2b4f266aae68c7c3df3ee6ce0beacfe96990ff59685441f479/small.avif",
           "width": 800
         }
       }
@@ -1154,11 +1916,25 @@
           "url": "/content/cms/media/photo/ewc-26/4e27159136b64294967df76265a06a8e/e3fac970e10f67d95a3ad448ad951584b551995b7c601402a75aa581783f27c3/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 87778,
+          "url": "/content/cms/media/photo/ewc-26/4e27159136b64294967df76265a06a8e/a1169e5a566ded77a2420c349ee237a76b812916d2fc93cbdc5195a2c8e0f81d/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 43746,
           "url": "/content/cms/media/photo/ewc-26/4e27159136b64294967df76265a06a8e/e73fe373d364863653479b12d45bbfc6f0599987c744788ff53ac893ffa4d9c2/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 32891,
+          "url": "/content/cms/media/photo/ewc-26/4e27159136b64294967df76265a06a8e/e28073a6f92908e666f7ebe45607ea073843ab3261f81badf169f1ebba29d28f/small.avif",
           "width": 800
         }
       }
@@ -1175,11 +1951,25 @@
           "url": "/content/cms/media/photo/ewc-26/53894c67ff744526be24ba6b118120d5/417a5c6fe4cd3783a66a7eb12fbef03ea5c023e1d6aaebf715853581f68a0fb5/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 101772,
+          "url": "/content/cms/media/photo/ewc-26/53894c67ff744526be24ba6b118120d5/cea65a6cfb35a6a8a919628d51078c18615146f1a3a87d7d5e1422a2147ba2e4/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 51260,
           "url": "/content/cms/media/photo/ewc-26/53894c67ff744526be24ba6b118120d5/cae24298a68b1fda544626e6d2b0df96b7070368d10472fa1f4eb1dabd90f994/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 42307,
+          "url": "/content/cms/media/photo/ewc-26/53894c67ff744526be24ba6b118120d5/b2e3ccd4e9a36658ad9d19ef5f2120e6f023e39ed8c22d812e3de6d437a96870/small.avif",
           "width": 800
         }
       }
@@ -1196,11 +1986,25 @@
           "url": "/content/cms/media/photo/ewc-26/56a50599a6e241c1ab235e5acf2fa635/e61c55c1c80d265e54473bdbe26b58dac4be091f223fa0b17e0d011535a16b21/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 70423,
+          "url": "/content/cms/media/photo/ewc-26/56a50599a6e241c1ab235e5acf2fa635/6b76fbfc4ccd23d3e07621f31b9aa2575d7fcdfdaff33d8fbb863378b5eaeb04/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 31968,
           "url": "/content/cms/media/photo/ewc-26/56a50599a6e241c1ab235e5acf2fa635/b824dd18ca83b40399d9f984cf5486e205321a42f8d7c70480694cce698e230e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 24912,
+          "url": "/content/cms/media/photo/ewc-26/56a50599a6e241c1ab235e5acf2fa635/ded43e74b9c1386cd116a9489dbc90499ef29db3bbec831fda40b30557566944/small.avif",
           "width": 800
         }
       }
@@ -1217,11 +2021,25 @@
           "url": "/content/cms/media/photo/ewc-26/57138bab22c24e898836c7b730fc290e/4c6ae7d1b784d5fd52a76c34a5ee166f3af278cdb9a58632c0003bd95b10594f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 76429,
+          "url": "/content/cms/media/photo/ewc-26/57138bab22c24e898836c7b730fc290e/be011141d92b66bfb2a4c47d11f3bfc6e0bfb5de31c9974a8255e3d1d9a5d045/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 40064,
           "url": "/content/cms/media/photo/ewc-26/57138bab22c24e898836c7b730fc290e/7c8626a7c27c68f9b4ecb7ec6177ad7f92be596258cc52c02c0d32babdaf8e97/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 32540,
+          "url": "/content/cms/media/photo/ewc-26/57138bab22c24e898836c7b730fc290e/d2009da2cc7c455d32a6166f2d6e12287d810cb217fb4b5b54f7951cc6bb993c/small.avif",
           "width": 800
         }
       }
@@ -1238,11 +2056,25 @@
           "url": "/content/cms/media/photo/ewc-26/594fec3d33674f1aaf927fed4d05e4b0/514dd8d15759a0cbab1e44541be03d8a5e3eb4d09e1a083d8bd6e5b429746edc/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 42199,
+          "url": "/content/cms/media/photo/ewc-26/594fec3d33674f1aaf927fed4d05e4b0/9478812d9b2dab2e69775c1659a6ea1b9dfc7ba2ee0b997a132c17d7ed9d55ea/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 26148,
           "url": "/content/cms/media/photo/ewc-26/594fec3d33674f1aaf927fed4d05e4b0/fd93b01a63ef508de95efa0da5c5985814b592effb8ffcc3cb179e070d5f41f3/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 19348,
+          "url": "/content/cms/media/photo/ewc-26/594fec3d33674f1aaf927fed4d05e4b0/421491c29756c6ca563bcd9fba495bd3180865e4412ac1ac2912967c5383698c/small.avif",
           "width": 800
         }
       }
@@ -1259,11 +2091,25 @@
           "url": "/content/cms/media/photo/ewc-26/5ad2d9314a2a40268ea864adea6019a3/d07f495327133e1daf0f76c5ee076babe035fd3b051d460fe4703e4763d6a223/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 118227,
+          "url": "/content/cms/media/photo/ewc-26/5ad2d9314a2a40268ea864adea6019a3/cd155d93ceba8c002e2326ce3c47c9bb57429209ab66fde25894ab0dbc347f28/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 44404,
           "url": "/content/cms/media/photo/ewc-26/5ad2d9314a2a40268ea864adea6019a3/1a55611568ab1aa3c8268d5dae45e6aa54edfec40d3df0636742851d281afb85/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 37587,
+          "url": "/content/cms/media/photo/ewc-26/5ad2d9314a2a40268ea864adea6019a3/1d37ac92cc4e2c372c25ae8c48bfb3137862ba2af95307d45f09e392274bdd2c/small.avif",
           "width": 800
         }
       }
@@ -1280,11 +2126,25 @@
           "url": "/content/cms/media/photo/ewc-26/5c092e99deb24f7787cf43735cb4d729/2ac6f674287b28abcde68a06073397ff5e0f860fca560a8b87231fcbe203d676/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 47718,
+          "url": "/content/cms/media/photo/ewc-26/5c092e99deb24f7787cf43735cb4d729/44159bd8a4338acf6d83bf63aa915da34a493907fb85d0cfe09a876c45a843ba/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 21848,
           "url": "/content/cms/media/photo/ewc-26/5c092e99deb24f7787cf43735cb4d729/7e4fa2aa4de7ffe8542dfbaee06a0bff16960745d38c5d16d5121a169dd3d2a8/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 18732,
+          "url": "/content/cms/media/photo/ewc-26/5c092e99deb24f7787cf43735cb4d729/35ca3a2b5aaa5bcdc4cd7c01384d109b7c9aaa47c3bee47bc3273f6fe9f574c2/small.avif",
           "width": 800
         }
       }
@@ -1301,11 +2161,25 @@
           "url": "/content/cms/media/photo/ewc-26/5c6947434fec4ed1aafc1a8b1df68361/56ca69a48045502f54bf6f40d803793e5c4cc322a809bf3b2e4661d52e6e88e3/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 31684,
+          "url": "/content/cms/media/photo/ewc-26/5c6947434fec4ed1aafc1a8b1df68361/faca6636dd6df36b02d6f4aeb863eb0f145908c4253cd8a635be7f0b89a50c14/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 29658,
           "url": "/content/cms/media/photo/ewc-26/5c6947434fec4ed1aafc1a8b1df68361/18a27b1e8a71b452de3ab7cc7ecf05283090acdb74cf3dbb520de13b567a9d72/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 22128,
+          "url": "/content/cms/media/photo/ewc-26/5c6947434fec4ed1aafc1a8b1df68361/8a19157a0b6b2530b3f873d535aedd3e3854134487faa6950f82e4118a1b2cc9/small.avif",
           "width": 533
         }
       }
@@ -1322,11 +2196,25 @@
           "url": "/content/cms/media/photo/ewc-26/5d770a2b41c44ec9ae719d6f22d15652/b23d57106d269676f59f30ede550896cf54a145f6af0ddfe8c5c4aaf28b04873/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 40200,
+          "url": "/content/cms/media/photo/ewc-26/5d770a2b41c44ec9ae719d6f22d15652/b2483271efde866cf53fb71e096ee8f3401c9f525290e4c53909aec120302370/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 34762,
           "url": "/content/cms/media/photo/ewc-26/5d770a2b41c44ec9ae719d6f22d15652/aa007fa1d26516eb75fa80da34dd7941887595c79eda0a410d02b8acce38a999/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 28376,
+          "url": "/content/cms/media/photo/ewc-26/5d770a2b41c44ec9ae719d6f22d15652/963ce55104ce6d1a7662e93fdc5d53c21e55c2556b814b29ca31c6fcfb8082c0/small.avif",
           "width": 533
         }
       }
@@ -1343,11 +2231,25 @@
           "url": "/content/cms/media/video/mcskyz-hvf/606ef3a7e5074c759b42d092df655d00/bad8b5987cd17a07bf12051a2da82d69427e83c3452f110506073b66b2447fea/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 49323,
+          "url": "/content/cms/media/video/mcskyz-hvf/606ef3a7e5074c759b42d092df655d00/f3055ad3185b4ea6ef5d5d5bd2e3c6dbb7e2b746e1b924d18ff0c8c17c8b41cc/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 21770,
           "url": "/content/cms/media/video/mcskyz-hvf/606ef3a7e5074c759b42d092df655d00/8d293e8b900409aa331431e7e9d4b48afd90cbdbd10b819cc9c1e19cd81e4912/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 20866,
+          "url": "/content/cms/media/video/mcskyz-hvf/606ef3a7e5074c759b42d092df655d00/58c5ce14110dc50078bb0805badf26b267ca9ebf882608911917a3311fcf3d3c/small.avif",
           "width": 800
         }
       }
@@ -1364,11 +2266,25 @@
           "url": "/content/cms/media/video/mcskyz-hvf/627c49bbb3fd43ce90b7de7132d5ad29/f74e45e6259980f06d651ddb1655548d22774d704065b2de7a076cecb1c00bdb/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 22984,
+          "url": "/content/cms/media/video/mcskyz-hvf/627c49bbb3fd43ce90b7de7132d5ad29/5062c46e3c1053eb3a8dfbef5e9be827d888c218f5c92e4454d6e3e67c2f5e22/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 9430,
           "url": "/content/cms/media/video/mcskyz-hvf/627c49bbb3fd43ce90b7de7132d5ad29/e346e4df44fb405a2677584008e0ca7947172947b1f8f086b3c3733b3a438f6f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 7474,
+          "url": "/content/cms/media/video/mcskyz-hvf/627c49bbb3fd43ce90b7de7132d5ad29/77c9436a4049f97451047ac7e5548655e02196804cdb2622995f5f5d0c60a277/small.avif",
           "width": 800
         }
       }
@@ -1385,11 +2301,25 @@
           "url": "/content/cms/media/photo/ewc-26/62f8f7a63c1748bf844cf6cc8ddc561d/29c04c54ab73cc127f422319333f0eb83fd21cd5ce8264bc39f5d07d876a5541/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 72180,
+          "url": "/content/cms/media/photo/ewc-26/62f8f7a63c1748bf844cf6cc8ddc561d/8bd0d038e4e031995fecd6b087ef96771e154a2dce1f85e35f0caf133132f039/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 34884,
           "url": "/content/cms/media/photo/ewc-26/62f8f7a63c1748bf844cf6cc8ddc561d/b653e4f491ece9a09c84d83dbfd6e4cd2af42c6b9772e3f9f8c950587f58660b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 29458,
+          "url": "/content/cms/media/photo/ewc-26/62f8f7a63c1748bf844cf6cc8ddc561d/c833a8b024625937370e0d65c0d05e8cecc897a7d8bf46a010a4ce1bd2f49f25/small.avif",
           "width": 800
         }
       }
@@ -1406,11 +2336,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/64e3904390cb455c863e6258879e5158/cba91020f842a8f2ee81d90cce1786e305ae7ab6d0178489f7a81efb9102f976/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 145440,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/64e3904390cb455c863e6258879e5158/c93e3542231f079ac44c723a4e2c8946d5246b6f800767b26ca5e825a3c42bad/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 43760,
           "url": "/content/cms/media/photo/telethon-gaming-2025/64e3904390cb455c863e6258879e5158/1bc6e55c6d6ff5cb5ea19874aa46de6009abb8c820521d11b1b24083c3eba080/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 38001,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/64e3904390cb455c863e6258879e5158/b344abb4fdc2dd8682c8a116a1f1fed7ffd99447360734a3a4b8fb7b0a821f80/small.avif",
           "width": 800
         }
       }
@@ -1427,11 +2371,25 @@
           "url": "/content/cms/media/photo/ewc-26/6819f99b842a4e27981ae45257d7c1c9/54cb14a6c5374ae2949c7850727b72129471a9677bb0b9f97c2449c2c45d28b3/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 36144,
+          "url": "/content/cms/media/photo/ewc-26/6819f99b842a4e27981ae45257d7c1c9/14fc2991e863802cc255fdb91bf7075e6a58592322a3fe1f7477553e5b58effd/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 31816,
           "url": "/content/cms/media/photo/ewc-26/6819f99b842a4e27981ae45257d7c1c9/64cd69e9c690eab122fed017ca493fa3e4372473220966174653c827f0e9aa70/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 25101,
+          "url": "/content/cms/media/photo/ewc-26/6819f99b842a4e27981ae45257d7c1c9/e1f04a1885d6cb2df47ff3c5433691b5eb797962a84186fb23ac934688ad4a9d/small.avif",
           "width": 533
         }
       }
@@ -1448,11 +2406,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/6c512ce0478f4040bbf40f1c5dae7f93/99ba03f69cf53876f720d42b74bd9a63abe0db801e90574bbc128d4809ce438c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 47697,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6c512ce0478f4040bbf40f1c5dae7f93/f4c7b027c27330f7873db43a902841149ce0e79f181edd88b10bb4cb22d1fa9c/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 25486,
           "url": "/content/cms/media/photo/telethon-gaming-2025/6c512ce0478f4040bbf40f1c5dae7f93/0a8c48839d1e186c3c26c7ccb057bfb4d53d71c927022de5f63afb9c3f41401b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 19216,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6c512ce0478f4040bbf40f1c5dae7f93/be6cd2ef43fe9a0a0b337da78807d5fe04d9bec2a26d6872fe396959898021b5/small.avif",
           "width": 800
         }
       }
@@ -1469,11 +2441,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/6c6ba6e4b4d240569c64d6483f9ab39d/9d30d5dd17d2f02d6fbc7b3fe0298b24099677cbf1cb46b7bec0e8e4e4823021/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 36845,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6c6ba6e4b4d240569c64d6483f9ab39d/415e2e3254df64f1d21c76fa91de7a7e2373fce6623cfa13ca5a767b23e61e56/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 30936,
           "url": "/content/cms/media/photo/telethon-gaming-2025/6c6ba6e4b4d240569c64d6483f9ab39d/fb66e63a6f89851ac0325e20262b0f0b768e7026d290c0bcbae9d332feae1d6a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 24532,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6c6ba6e4b4d240569c64d6483f9ab39d/31d1a805ebfa6ac8353cd706ea37a05cccdbdac244318d48db531e87f9904a21/small.avif",
           "width": 533
         }
       }
@@ -1490,11 +2476,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/6ca1b6d278a44c2db3ef92bb83f29e9e/3eda91565508f2f2e23619b14e127414f2e93993a3227ce0e4248af158fb6015/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 95605,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6ca1b6d278a44c2db3ef92bb83f29e9e/ab973457c8e58463e235f48faa072ed1277527ca40ac45a8ae3c0ccae1fb99f1/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 44240,
           "url": "/content/cms/media/photo/telethon-gaming-2025/6ca1b6d278a44c2db3ef92bb83f29e9e/e5eddc954d0959cb14eca9798339fe68453e645b8ca4edcc310c7fd518dc153e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 38194,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6ca1b6d278a44c2db3ef92bb83f29e9e/6313d33e48a1113539c1d57775e0fcb77dd91a0b5da0b5077e3ea1912e9424f2/small.avif",
           "width": 800
         }
       }
@@ -1511,11 +2511,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/6d63c3675ad549fba289e86f267e82ed/4324546e9f82dc2a8b606f6063a6727358ddbc78bdfc22b02da9bb3bff84c5a1/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 106788,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6d63c3675ad549fba289e86f267e82ed/a1f2a061bb167b3f6fe2f793262b1737b521e61e4917b556884656309ddadc5c/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 70556,
           "url": "/content/cms/media/photo/telethon-gaming-2025/6d63c3675ad549fba289e86f267e82ed/8a5ceedc5818531563f5a4ca03817842062e6c68008c5c89447ab066e000b9f7/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 61585,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/6d63c3675ad549fba289e86f267e82ed/d88d81a045530a3bad943b619a4d891c26d8c1441cb4eab4db4160a1ce7cf866/small.avif",
           "width": 533
         }
       }
@@ -1532,11 +2546,25 @@
           "url": "/content/cms/media/photo/ewc-26/6e2b07242a2045fa92b7baf1ad3702e3/b0a7fe6bef82725c74e8a930954c99bf86710cbc9045c3ba2321af5a4c7f780b/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 51822,
+          "url": "/content/cms/media/photo/ewc-26/6e2b07242a2045fa92b7baf1ad3702e3/7b5a882bd3578977c49549c5129cadc5c57f7bfa055b668a4d86ec3c7e9b8962/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 35434,
           "url": "/content/cms/media/photo/ewc-26/6e2b07242a2045fa92b7baf1ad3702e3/99e94d3815ab0c3ff4b07d97b362ea91c919318c3bdec84bb7b32fcf90fcaffd/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 31348,
+          "url": "/content/cms/media/photo/ewc-26/6e2b07242a2045fa92b7baf1ad3702e3/f5ff8ea4dde0b7403bd1eee1a05ac1292d51322998733723dc671c60ffafd408/small.avif",
           "width": 533
         }
       }
@@ -1553,11 +2581,25 @@
           "url": "/content/cms/media/video/concept-projects/6e42272b499747ba965da6b85461103d/f3fc47766fc072e86440200a7128d003e7a0698d08c107769735367a56ba6887/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 42684,
+          "url": "/content/cms/media/video/concept-projects/6e42272b499747ba965da6b85461103d/27c3ef182665439e418d1d96ed430263e2a8598cc2dbed41a9c011a970eea940/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 14586,
           "url": "/content/cms/media/video/concept-projects/6e42272b499747ba965da6b85461103d/3a2b85331b6849a7174d75ad9392bf148fc78a60ef47f857018011facf575bf8/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 11288,
+          "url": "/content/cms/media/video/concept-projects/6e42272b499747ba965da6b85461103d/e39880a4af26c207b4ffda4ca6eb386e2920e72e9921f12fd7a693b29a52c263/small.avif",
           "width": 800
         }
       }
@@ -1574,11 +2616,25 @@
           "url": "/content/cms/media/photo/ewc-26/6f128a4dcd264d3596d2d28f37dfe773/0402cf2f7fb7043e760a312ea883910d664e250ace990dcd632850776b5e8abc/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 71174,
+          "url": "/content/cms/media/photo/ewc-26/6f128a4dcd264d3596d2d28f37dfe773/dde3c922f461201f2ed8f0bb023b0e9ec9f9d32daed7ec6ea4ecf34122af409c/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 32548,
           "url": "/content/cms/media/photo/ewc-26/6f128a4dcd264d3596d2d28f37dfe773/f0f1ad451cb6810aeca20efc39d75428afdb0dde31772eab61397c8e4efb1ac0/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 24945,
+          "url": "/content/cms/media/photo/ewc-26/6f128a4dcd264d3596d2d28f37dfe773/b63017a5151135891ff556a840d39b4a11740a3d37a89986c4fa96e7b2deb9cb/small.avif",
           "width": 800
         }
       }
@@ -1595,11 +2651,25 @@
           "url": "/content/cms/media/photo/ewc-26/71f6a9710c21441991618dada6fc6cb5/d584e400a5c6e10afcbab3bcbb7a6168c563e1ead992ab1898a4dc3dd780d8ae/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57061,
+          "url": "/content/cms/media/photo/ewc-26/71f6a9710c21441991618dada6fc6cb5/75fab438a4a2f8c960198ea908ac89ed3bfe88d4c34f7d0e0c66e51b014a6016/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 23768,
           "url": "/content/cms/media/photo/ewc-26/71f6a9710c21441991618dada6fc6cb5/d6daf3561cd7d9dc3517d42ce1fcc742260256d1ab6926a4e01e7003f2fe540c/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 19159,
+          "url": "/content/cms/media/photo/ewc-26/71f6a9710c21441991618dada6fc6cb5/7c3752f1d9465b15478bba79f0d510436b15d724fcf63eba9ca486295ed5b888/small.avif",
           "width": 800
         }
       }
@@ -1616,11 +2686,25 @@
           "url": "/content/cms/media/video/sameztwitch/728d9f0235d045e2b11c750adf9ee8ee/e206ded46f05da2bbcf965f81c5dd8e5684fe919aa00c440c37079d69560a714/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 22920,
+          "url": "/content/cms/media/video/sameztwitch/728d9f0235d045e2b11c750adf9ee8ee/13212245be4baee830553d92cbfb02312d37598d0f7574079553e8da408bdcc2/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 16702,
           "url": "/content/cms/media/video/sameztwitch/728d9f0235d045e2b11c750adf9ee8ee/f7b743720f8b7795e2183fa7f1957b2ab4b0788e1e148a17a6707a5818d6099a/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 11849,
+          "url": "/content/cms/media/video/sameztwitch/728d9f0235d045e2b11c750adf9ee8ee/113c3ffac087dc88d7ec84999b3f0aeeb6a68b041f7d6ba2e7e0e841a5e5aa56/small.avif",
           "width": 800
         }
       }
@@ -1637,11 +2721,25 @@
           "url": "/content/cms/media/photo/ewc-26/7611b529649e407699f3bf9124f7b65b/b8300dcd39921711384f3bcedcd276524184260d7c44d6fe2474f9930e2dea45/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 29473,
+          "url": "/content/cms/media/photo/ewc-26/7611b529649e407699f3bf9124f7b65b/0c58e74bb4554c47002db2d3e2587489c7330152bcdf2a8233308b150be94c40/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 27314,
           "url": "/content/cms/media/photo/ewc-26/7611b529649e407699f3bf9124f7b65b/4b5cd23c4436a6c3772578c6eaf2f2f56f54f181d7d788d5a23e42ca0a044295/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 20846,
+          "url": "/content/cms/media/photo/ewc-26/7611b529649e407699f3bf9124f7b65b/992b8b3ec3bf1a99947954f786b886563a8222dc7d916b4b23955318a0b8b259/small.avif",
           "width": 533
         }
       }
@@ -1658,11 +2756,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/7adbf675591a4c78a9760d7477505d2a/37267aab2ef366d72dbf59c49f65f08a22ce3c90e25795b07e42f61208c2354d/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 37919,
+          "url": "/content/cms/media/photo/living-the-dream-2026/7adbf675591a4c78a9760d7477505d2a/b77eabe2ac7e8967d0ece724b15e577af525ca83d52da8dbf6fdb7249ac9656b/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 27904,
           "url": "/content/cms/media/photo/living-the-dream-2026/7adbf675591a4c78a9760d7477505d2a/2d0e48415fbfd3c37d4b4aaa34993f099cac9508c0779d66cbe0641f22fbd11b/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 23414,
+          "url": "/content/cms/media/photo/living-the-dream-2026/7adbf675591a4c78a9760d7477505d2a/fc24f620e5a0aee20f49e3eef0ab76029d8f95315ca96405621ad4426197d6da/small.avif",
           "width": 533
         }
       }
@@ -1679,11 +2791,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/7b78b25c6153482b83416d740462e0c7/a68fa723135e680ac8f61a86f6be73aedca91b09cbdffbdec91a8a465e80f08e/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 40436,
+          "url": "/content/cms/media/photo/rlcs-paris-major/7b78b25c6153482b83416d740462e0c7/0be7f8669a92bb5bf9db43f50ef7c7ca21851f0ec34d35221d0ee6231df1dbe9/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 21778,
           "url": "/content/cms/media/photo/rlcs-paris-major/7b78b25c6153482b83416d740462e0c7/97754207e7a11406db6344f14d7293642f8189d299a98a608cea10d89fd1a207/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 13050,
+          "url": "/content/cms/media/photo/rlcs-paris-major/7b78b25c6153482b83416d740462e0c7/d4c9b76f2854fcd226a020757e21ba6aea61230d34d286177b3e4fdd1867b509/small.avif",
           "width": 800
         }
       }
@@ -1700,11 +2826,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/7d49c42631ea49f1945e0cbe129d521b/d753a3663c5d6d57ee45d38f646cd33a4a350df6eacc9f3a27f1660a910c2e14/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 50230,
+          "url": "/content/cms/media/photo/living-the-dream-2026/7d49c42631ea49f1945e0cbe129d521b/e706a6ef5c005b215b71bb5d1fd6400b786f2d01e926eab0578d81f99897db68/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 41708,
           "url": "/content/cms/media/photo/living-the-dream-2026/7d49c42631ea49f1945e0cbe129d521b/11da80b744f4933819b473bcdb7c1bd2ae5e9fe96613f37de4dadd67ed9159ba/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 35096,
+          "url": "/content/cms/media/photo/living-the-dream-2026/7d49c42631ea49f1945e0cbe129d521b/aa1239c50a273d4c59fc768ebcbe42aaadb56b55a8b2d3460e28399a4c356fcf/small.avif",
           "width": 533
         }
       }
@@ -1721,11 +2861,25 @@
           "url": "/content/cms/media/photo/ewc-26/7d7b086d12b448f2b9818b3550975a92/d3df11fbacc815fce15f7ccd32f7069ab694eec8c493e2ea720ffc7c6f754c99/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 78698,
+          "url": "/content/cms/media/photo/ewc-26/7d7b086d12b448f2b9818b3550975a92/75d5df403e62d350bdf8e3f131675eee96e6ff5b050e14f604f98b65efdc2307/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 41946,
           "url": "/content/cms/media/photo/ewc-26/7d7b086d12b448f2b9818b3550975a92/415767043a556cb73c34ded15c3ae679e2a5d590b24a002a535e864d4cd9ca3c/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 34845,
+          "url": "/content/cms/media/photo/ewc-26/7d7b086d12b448f2b9818b3550975a92/23f7d78bc938f19e73f165169d86f06dabf0813cdf114423c58ab80c3dce13e3/small.avif",
           "width": 800
         }
       }
@@ -1735,14 +2889,59 @@
       "kind": "video",
       "projectId": null,
       "variants": {
+        "poster": {
+          "height": 1080,
+          "mimeType": "image/webp",
+          "size": 60758,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/b478f534f8a731a1bfca46a7bccc62b2f7dca8a7125ae29310efdd483115d4b8/poster.webp",
+          "width": 1920
+        },
+        "posterAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 39258,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/6e8c65cde32d391fcb65f50f3797912c2df9ab600604c00ba3e499d87f11da50/poster.avif",
+          "width": 1920
+        },
         "video": {
+          "codec": "h264",
           "duration": 63.0,
           "fps": 25,
           "height": 1080,
           "mimeType": "video/mp4",
-          "size": 27561131,
-          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/190c169321a527b98a02c78672c3e57768eae7a76a21170d21f87d4a166b9f3d/video.mp4",
+          "size": 24440747,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/a7d3b02978dd5c03a15dc43ffa9713dc46c4c7ea1743c300f8b3730bce953716/video.mp4",
           "width": 1920
+        },
+        "video720": {
+          "codec": "h264",
+          "duration": 63.0,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 10101559,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/87914d482789495da678764c6d0506cc0588698eb6cf6a175d3633abdb8b1c23/video720.mp4",
+          "width": 1280
+        },
+        "videoAv1": {
+          "codec": "av1",
+          "duration": 63.0,
+          "fps": 25,
+          "height": 1080,
+          "mimeType": "video/mp4",
+          "size": 10437057,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/4bb882923d3235572030d48bdbe6f27b4eb04e8c2d78febb3d11ab316e1af29b/videoAv1.mp4",
+          "width": 1920
+        },
+        "videoAv1720": {
+          "codec": "av1",
+          "duration": 63.0,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 5434315,
+          "url": "/content/cms/media/video/vitrine/8690d749560241fb81228012e8f18f9c/a0f7cbd9d860da44c5bafa3b698520f164790714f816b967d5e4e0073f374ab4/videoAv1720.mp4",
+          "width": 1280
         }
       }
     },
@@ -1758,11 +2957,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/88066dba9bd04648897dfbb0db56e198/7ab6307288e96a2914e5f516f2673574b339dac171fe2e91bccfd11127167544/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 63345,
+          "url": "/content/cms/media/photo/rlcs-paris-major/88066dba9bd04648897dfbb0db56e198/2fd0cac5c8d96d8bfb0f41c2f77784130387aef0bfad0e35d73d55a2cfb7ff23/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 50094,
           "url": "/content/cms/media/photo/rlcs-paris-major/88066dba9bd04648897dfbb0db56e198/37f0df9a15f4591daa3f251f64fae060a28bfac4a879f2db7ed12c731cd659b9/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 42641,
+          "url": "/content/cms/media/photo/rlcs-paris-major/88066dba9bd04648897dfbb0db56e198/6340981f672d49337cb0839dfdc1b2d5ea4e5787da136dbca7a5cf54d21eb384/small.avif",
           "width": 533
         }
       }
@@ -1779,11 +2992,25 @@
           "url": "/content/cms/media/photo/ewc-26/8d0d83eea1814de9850735a1504bb16e/51bd9579ffbf2837d9c10ef964c9f4d9de4afde7e146725922d9b16de55cf29f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 119029,
+          "url": "/content/cms/media/photo/ewc-26/8d0d83eea1814de9850735a1504bb16e/a8d78bdd6781b7d28aa5567787f9b96b8381ae56edfe64e50a678800fc473fc2/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 63418,
           "url": "/content/cms/media/photo/ewc-26/8d0d83eea1814de9850735a1504bb16e/d108d25643f650ee1fff83bd7c0758063c9628f75afc07301d802a2f87fd3e0f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 50822,
+          "url": "/content/cms/media/photo/ewc-26/8d0d83eea1814de9850735a1504bb16e/687b9092940ebad1bcbbe8fd593f2af23d2291834091ed8135bbb340091d68eb/small.avif",
           "width": 800
         }
       }
@@ -1800,11 +3027,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/8e1c8a17e4ba4efd8ff19bad59129055/695d150606694098959d80e1103b3b203f37ed3872ea4b9da47be7397d5394a5/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 79942,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/8e1c8a17e4ba4efd8ff19bad59129055/33d12cdba4b7e45fc416e64bcb040ef844a36b99618dab5f6418c0be369bad6f/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 36848,
           "url": "/content/cms/media/photo/telethon-gaming-2025/8e1c8a17e4ba4efd8ff19bad59129055/4e40fe9d6c9d3e8f946ec820c8f39b30fd5213ad0c83743041d692381685ff2c/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 29639,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/8e1c8a17e4ba4efd8ff19bad59129055/9956d934739fb6dd97fe4f3a5f6eb20be2cb6a135ff336ea8626a8fda77fb267/small.avif",
           "width": 800
         }
       }
@@ -1821,11 +3062,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/8eb20dc895b148cda38edf73a038bf1a/315daaf45ea3c15794a223c2689115eec5c25cfa1a6b740d5a75a9e4d6de95d6/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 27886,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/8eb20dc895b148cda38edf73a038bf1a/16f7839bce8de9100bc51a6e691f31c69988b1857645da47d158233f31d7b06c/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 26716,
           "url": "/content/cms/media/photo/telethon-gaming-2025/8eb20dc895b148cda38edf73a038bf1a/db3f8b3f557ab9168fc08d3d9108be12b8d557621969eb4e50ad1cea27098525/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 19360,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/8eb20dc895b148cda38edf73a038bf1a/9a21f3fd399281d248c54bd04c2fecc7a20c493c2b59a62c91f131d8259a7f1f/small.avif",
           "width": 533
         }
       }
@@ -1842,11 +3097,25 @@
           "url": "/content/cms/media/video/sameztwitch/8fcf58ef256d437ea27217fe05e9bf06/b3147953f2d571b460b5ccc85adb69fe79d018ff22dbe0f5a051ae1f1c9b65a8/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 25940,
+          "url": "/content/cms/media/video/sameztwitch/8fcf58ef256d437ea27217fe05e9bf06/71e5d8fb2bd71d6b86dbf8da6bcee024004cf8e677b75ca192b4c7d8f70bdf5f/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 17612,
           "url": "/content/cms/media/video/sameztwitch/8fcf58ef256d437ea27217fe05e9bf06/3e3fdf289638fb8b6bea5a619ba73f1f6ca95b9fe5cd6e3e76fdeadd0ce7e8b4/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 12443,
+          "url": "/content/cms/media/video/sameztwitch/8fcf58ef256d437ea27217fe05e9bf06/f90dc1e18fa7da6d85aa7947b24d67bc8c1cf2e45ae05872af0426f288ff6a9c/small.avif",
           "width": 800
         }
       }
@@ -1863,11 +3132,25 @@
           "url": "/content/cms/media/photo/ewc-26/9025acdd108d40ed838c2308967fa087/f7eea98fe1db38b30883f2af5ff53fe719a65d75e2633595a058c86d7f8888f3/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 134446,
+          "url": "/content/cms/media/photo/ewc-26/9025acdd108d40ed838c2308967fa087/2e96d69f55327b10aea3e3afb8d74f10b172468a4ff428e8982ae7bf224a6d90/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 42584,
           "url": "/content/cms/media/photo/ewc-26/9025acdd108d40ed838c2308967fa087/d50adb6a1568a7a061681b03f5e9c5da3e436374e2485ccd794b472cce69efef/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 39641,
+          "url": "/content/cms/media/photo/ewc-26/9025acdd108d40ed838c2308967fa087/2df06ac22e1f579b584374e80d30e39637bad13e6ecbf5fa77efada524fa32c6/small.avif",
           "width": 800
         }
       }
@@ -1877,14 +3160,59 @@
       "kind": "video",
       "projectId": null,
       "variants": {
+        "poster": {
+          "height": 900,
+          "mimeType": "image/webp",
+          "size": 3638,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/b2ab8167186226342682f344a0ad8562fd0a59234bce6759e41f7b821560a22a/poster.webp",
+          "width": 1600
+        },
+        "posterAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 1275,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/2b41de3d6f0baf801ce49795b9e26312e1145c567121531ad3893857ba2bce0b/poster.avif",
+          "width": 1600
+        },
         "video": {
+          "codec": "h264",
           "duration": 50.52,
           "fps": 25,
           "height": 900,
           "mimeType": "video/mp4",
-          "size": 5910398,
-          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/dd5d216084582b4999dde53657ef0042b1a6bea126771e19633ed24d7e458f06/video.mp4",
+          "size": 5267472,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/45f03285c4890efc866d0043ed813660b43d91bc22473ec76047841e508dc370/video.mp4",
           "width": 1600
+        },
+        "video720": {
+          "codec": "h264",
+          "duration": 50.52,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 3132304,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/a24fcc52873ba2b7f3b3dbd3a5a26cfa0bbf2e53da49eaa879df29dc3e548699/video720.mp4",
+          "width": 1280
+        },
+        "videoAv1": {
+          "codec": "av1",
+          "duration": 50.52,
+          "fps": 25,
+          "height": 900,
+          "mimeType": "video/mp4",
+          "size": 3727261,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/1ac1f45eeaa4f57a8daba3f058e717023249d512a9a0a37884cc6d1541d2a853/videoAv1.mp4",
+          "width": 1600
+        },
+        "videoAv1720": {
+          "codec": "av1",
+          "duration": 50.52,
+          "fps": 25,
+          "height": 720,
+          "mimeType": "video/mp4",
+          "size": 2193776,
+          "url": "/content/cms/media/video/concept-projects/913dca647b364b71a946fa652f7df512/629ef7f430ff24832d88deee06e2b78a3d38f2d265c765b73ba5d6dc7534c927/videoAv1720.mp4",
+          "width": 1280
         }
       }
     },
@@ -1900,11 +3228,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/983a6904fed94e6d86531edd22258ed3/14fac11d6c95701e7a62e33275c21c84f2df3623f70e6380281e76601ac8d6d1/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 23596,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/983a6904fed94e6d86531edd22258ed3/b043234e625312bfc2c36c40adf0c0e9a1f93537fc4f5aed36a6a07695ba3ed5/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 21918,
           "url": "/content/cms/media/photo/telethon-gaming-2025/983a6904fed94e6d86531edd22258ed3/2b645cd9e4cdca98d89c89f0818339f396ac3313854d6c67b8f5a4040e58ffb6/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 16522,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/983a6904fed94e6d86531edd22258ed3/13ff0851a4efb6a5c1e19723bacda535449ccb43e2431db8881f14d7f11557e7/small.avif",
           "width": 533
         }
       }
@@ -1921,11 +3263,25 @@
           "url": "/content/cms/media/video/concept-projects/985348b143ea4feeb879dac2e99d1e34/deb39bad99e8277d96858486826536974f9ab78634db52d26e9a0fefc7dbbd9a/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 14026,
+          "url": "/content/cms/media/video/concept-projects/985348b143ea4feeb879dac2e99d1e34/11ce5c367b3e256c3f6d5ada0a8981df7f7179fe85fb287481c0fab889072077/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 5820,
           "url": "/content/cms/media/video/concept-projects/985348b143ea4feeb879dac2e99d1e34/7c05a1c8f49f9bf40fd443fa067087cf616944919bfddf30ec70255d531fe341/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 5391,
+          "url": "/content/cms/media/video/concept-projects/985348b143ea4feeb879dac2e99d1e34/73e18342e44aa5f53e20c44366f862fd845f814beb7b84f9c5aed619f165cb9f/small.avif",
           "width": 800
         }
       }
@@ -1942,11 +3298,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/99f17309fe5f41f484536cb37448503f/d104c71efc64db6e8c339068ea82c6631e271162c9841391bce6d38b51cb1225/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 79137,
+          "url": "/content/cms/media/photo/rlcs-paris-major/99f17309fe5f41f484536cb37448503f/f0f18a8b07e56eb68a06ab04a89e2e099f1aec59e6f5558f2278353b9a68a6f4/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 58312,
           "url": "/content/cms/media/photo/rlcs-paris-major/99f17309fe5f41f484536cb37448503f/78eab5eb8e969074c29f312f5525613454e1336563c0c4661163ceee12eeddf4/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 49383,
+          "url": "/content/cms/media/photo/rlcs-paris-major/99f17309fe5f41f484536cb37448503f/a6014557f2e92576aac6ad194a441f65f1f4769729027bac185afe9f82127d39/small.avif",
           "width": 533
         }
       }
@@ -1963,11 +3333,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/9a162fc097224b2b9b80a9f094949628/02bcec1b90f0742829ace6ea31afb976095833b202dc3489ce3e2229be40bf6a/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 59264,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/9a162fc097224b2b9b80a9f094949628/dcbc0db9c30e6431ba0a850053871da279cacad7cd13136ad47c1fef0573eca1/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 44018,
           "url": "/content/cms/media/photo/telethon-gaming-2025/9a162fc097224b2b9b80a9f094949628/525689a18a67fb22105af4ad21ba9a7443c194f99a3b087ce8966d769d3a6dab/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36569,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/9a162fc097224b2b9b80a9f094949628/0f848a2faf9398110560210ad54e77501c1a505b7e1bb46603cb84a6ce7516a6/small.avif",
           "width": 533
         }
       }
@@ -1984,11 +3368,25 @@
           "url": "/content/cms/media/photo/ewc-26/9d18069c76b84916b49404a79ae5020d/26faa7badbb7cdccd675417e742fe4ffca147f470bdecab7e0e329b5170d08a6/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 95186,
+          "url": "/content/cms/media/photo/ewc-26/9d18069c76b84916b49404a79ae5020d/3cbae2e59b592b325d5bc514858ad02db6f3794432e3406f34903fbf3d250a75/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 49772,
           "url": "/content/cms/media/photo/ewc-26/9d18069c76b84916b49404a79ae5020d/cbc0544121ef17182517f9a6bf9277f59c2bf139ea311f54618c3882be2c50b4/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 41236,
+          "url": "/content/cms/media/photo/ewc-26/9d18069c76b84916b49404a79ae5020d/4c22ec76cb84b6d52d394abf4a6f7c0c92651e934f22fccd8b54be7f079926cf/small.avif",
           "width": 800
         }
       }
@@ -2005,11 +3403,25 @@
           "url": "/content/cms/media/photo/ewc-26/a17905b3ce134f079d893dfd384290c7/3a03a68e907687511ed0544ebc5355c09adab99f8a1513d1bde9754035c1f77b/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 60095,
+          "url": "/content/cms/media/photo/ewc-26/a17905b3ce134f079d893dfd384290c7/880c1ca6180f54a8f03bd0f7db0b14b1436145e3f8de263670129bfe0ee91dee/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 51032,
           "url": "/content/cms/media/photo/ewc-26/a17905b3ce134f079d893dfd384290c7/bc9b6a792d432f6522bf576a1e0ca01c8485eee0530b23384ffdded840341916/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 43332,
+          "url": "/content/cms/media/photo/ewc-26/a17905b3ce134f079d893dfd384290c7/9987eea01590376ff3682edc90e0fd5f1c6c082e5fc3af940ad6395413f2dd34/small.avif",
           "width": 533
         }
       }
@@ -2026,11 +3438,25 @@
           "url": "/content/cms/media/photo/ewc-26/a28b7fe72cc24fbf83cba80ab2440ea2/364c6d74dd26d0a04b6f09a341620f948aa4c25a81e80464e48d5fcd62d1379e/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 35733,
+          "url": "/content/cms/media/photo/ewc-26/a28b7fe72cc24fbf83cba80ab2440ea2/5e1029d324701b073f6ff35fc7e9f6f41768432679a521f7ce1303742a0dd4a8/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 30282,
           "url": "/content/cms/media/photo/ewc-26/a28b7fe72cc24fbf83cba80ab2440ea2/57744bda97078e23cdc30a13d833507f20e9cfa4fc1631899ac842280badb1a4/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 23409,
+          "url": "/content/cms/media/photo/ewc-26/a28b7fe72cc24fbf83cba80ab2440ea2/577c41943c6d58729a5e595c1ebaf48cd5130944c052f3c6fff038ec71c000fd/small.avif",
           "width": 533
         }
       }
@@ -2047,11 +3473,25 @@
           "url": "/content/cms/media/photo/ewc-26/a31b079f108d4534864f4785b901dc79/7a35dacd445ddd10e71997ce0037e48a020d10c57a07e8120b94a32991c3965c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 103389,
+          "url": "/content/cms/media/photo/ewc-26/a31b079f108d4534864f4785b901dc79/d70d8d2bce83a0001e9dbf6738ab284e1163215ad83db68ee5bb30ca0406b97b/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 49762,
           "url": "/content/cms/media/photo/ewc-26/a31b079f108d4534864f4785b901dc79/59375767ae9aa938e70cb8181518b07ff31bda30e80e137eeb035a4d00029d08/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 43053,
+          "url": "/content/cms/media/photo/ewc-26/a31b079f108d4534864f4785b901dc79/f546143ef36927763aafe9bad3808126814287855f1505175905de149c5764ff/small.avif",
           "width": 800
         }
       }
@@ -2068,11 +3508,25 @@
           "url": "/content/cms/media/photo/ewc-26/a5e27f99576b40868e284a9b289c4a99/de8be4aeb7eca4f5cb8d10a0f9f8dd04d14015c0848eab1fa0efa61d2211abec/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 41699,
+          "url": "/content/cms/media/photo/ewc-26/a5e27f99576b40868e284a9b289c4a99/fe1f310c4475fa3f6e9ed3baeed6bc6e12c1c0953b86e7f5671b04373ec89ff2/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 32402,
           "url": "/content/cms/media/photo/ewc-26/a5e27f99576b40868e284a9b289c4a99/93f391c271bc893cfb6eeda9fd95d364c9345bf6f4964b5dd95fdea77bcbd20a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 26038,
+          "url": "/content/cms/media/photo/ewc-26/a5e27f99576b40868e284a9b289c4a99/d9dc4555d21b122e3f2941752abfadf7d2894d70464f443028e9be5931fc9285/small.avif",
           "width": 533
         }
       }
@@ -2089,11 +3543,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/a5ed56b95c254fb6ad7e6ff03e9265da/6a80aa5d800fb2df2526b22b1ffda1dcf2f704fbab7f13b74e9da3df48c71592/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 164580,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/a5ed56b95c254fb6ad7e6ff03e9265da/c97a20115fac411eca5f708a9021cf206817c20ed32c86bb85df263f9b23f314/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 56628,
           "url": "/content/cms/media/photo/telethon-gaming-2025/a5ed56b95c254fb6ad7e6ff03e9265da/1fd2d100c2efbfa5513a837c5e52f6a5a2ff4df392c75c5f179ea62dce6552b4/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 48614,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/a5ed56b95c254fb6ad7e6ff03e9265da/74c7330d42d164aadc1349443698f02ffbd79a599bdd93f42f2a657f85987575/small.avif",
           "width": 800
         }
       }
@@ -2110,11 +3578,25 @@
           "url": "/content/cms/media/photo/ewc-26/a712c2e96b8a436e9a185fb34c14a903/15f3bf4c6bfce4e4baa2304b080aea5e279868c272c4fcf60503a33548794692/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57643,
+          "url": "/content/cms/media/photo/ewc-26/a712c2e96b8a436e9a185fb34c14a903/d24e404103c0a0a5f10860619b42a7749d306204e36b2679ca3345a1d9e8dff2/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 48852,
           "url": "/content/cms/media/photo/ewc-26/a712c2e96b8a436e9a185fb34c14a903/2ad65b8f84c9c90ae7801bed3fc986bec861e1d455460fd53112dc85ee753800/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 40406,
+          "url": "/content/cms/media/photo/ewc-26/a712c2e96b8a436e9a185fb34c14a903/2b8229ebb24b0c56c7717d1378dafad9489ab56f4a1903dfaa6690243b3aebda/small.avif",
           "width": 533
         }
       }
@@ -2131,11 +3613,25 @@
           "url": "/content/cms/media/photo/ewc-26/a797caf070934b659ab780b026bcf5e5/143a27590eb8856a7205a8b0598b89147a480cd5702ff821846b988fa9ca4327/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 31589,
+          "url": "/content/cms/media/photo/ewc-26/a797caf070934b659ab780b026bcf5e5/ef5b1c8b6148643c42589d96abc2ad03642bd952ea34bfc3cdc3285bf3f2f105/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 27314,
           "url": "/content/cms/media/photo/ewc-26/a797caf070934b659ab780b026bcf5e5/09223e8bca6705501dadc4236388787425c64a9406e3133958f757ae6579c0c6/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 20346,
+          "url": "/content/cms/media/photo/ewc-26/a797caf070934b659ab780b026bcf5e5/abb552f83f53a14f28a906d5bd46982bae9a7e1bc424ddcb6be7b7d3181893a5/small.avif",
           "width": 533
         }
       }
@@ -2152,11 +3648,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/a9820708ece9465888371d5dad9d260b/07784001d6e2a7aac2d0d1a0742472399566be9159441a5e0336f0772419eb50/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 72348,
+          "url": "/content/cms/media/photo/rlcs-paris-major/a9820708ece9465888371d5dad9d260b/6a60d80248f484b299c231830cc682aaff78fdbeca7a0c53e637cfcab2b919c3/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 61298,
           "url": "/content/cms/media/photo/rlcs-paris-major/a9820708ece9465888371d5dad9d260b/4e88f1547c6c9ca3256e977117719de6e3efc3558814fbbea23a4eec5e91afcb/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 50419,
+          "url": "/content/cms/media/photo/rlcs-paris-major/a9820708ece9465888371d5dad9d260b/f76eaf22b23f8f5d5a7b771724e6aff3f0f8f713f5c89c68213e491426784ce3/small.avif",
           "width": 533
         }
       }
@@ -2173,11 +3683,25 @@
           "url": "/content/cms/media/photo/ewc-26/aa546046bd994840baa636c7a373ca2a/d80adcc45ff9e448717794b45add0012d824e5d88a8209da703e6ced4bc58cd6/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 54597,
+          "url": "/content/cms/media/photo/ewc-26/aa546046bd994840baa636c7a373ca2a/aa1a9adc47b951cadb61b8d811293b47a75585f74a8f19e6c4b293d400fb6460/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 46360,
           "url": "/content/cms/media/photo/ewc-26/aa546046bd994840baa636c7a373ca2a/f36889ee008c74d003228830d5159e2f5e71905e4f8f039146ceb7c289568d9a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36493,
+          "url": "/content/cms/media/photo/ewc-26/aa546046bd994840baa636c7a373ca2a/bac5c10a31fc35eebc9863c225ef46f0ed6221f07fd70faa1b198d29bbbdf9f6/small.avif",
           "width": 533
         }
       }
@@ -2194,11 +3718,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/adb51190f0e94cc98eecd57e3aa54a9d/3fb143b8e3fb013a0bd52248370c95f7cc9f248957cbcccd7160e0fcd6d5ab43/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 119921,
+          "url": "/content/cms/media/photo/rlcs-paris-major/adb51190f0e94cc98eecd57e3aa54a9d/da4492e225e33cea32576d1a24d29e87714564814d26da6dd36713e8b1afa875/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 85670,
           "url": "/content/cms/media/photo/rlcs-paris-major/adb51190f0e94cc98eecd57e3aa54a9d/8a1795cf02f6a07d9b13c74314f63ad9c6eba508cc9e19a279aa0c3d869b2918/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 79168,
+          "url": "/content/cms/media/photo/rlcs-paris-major/adb51190f0e94cc98eecd57e3aa54a9d/0954b604aeda3c34ffac6ccd8a1fb94fc24a146a5d5734e90264ee7d10715e7b/small.avif",
           "width": 533
         }
       }
@@ -2215,11 +3753,25 @@
           "url": "/content/cms/media/photo/ewc-26/b0407dc4795e4e9e94fba9409bc46295/b758bb9c0146ae9534940e01a55ca4598153b8cfaf8443d4356ab0359d25e394/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 47597,
+          "url": "/content/cms/media/photo/ewc-26/b0407dc4795e4e9e94fba9409bc46295/a43bb3000c943f06adf46beaa4e9d71e5940a60a5298f4a3d007a060ff28efa5/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 41382,
           "url": "/content/cms/media/photo/ewc-26/b0407dc4795e4e9e94fba9409bc46295/0f137d1a66fac1e353a8a292167d2691d917a165b2e26cf1146e49f3582f6bee/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 33263,
+          "url": "/content/cms/media/photo/ewc-26/b0407dc4795e4e9e94fba9409bc46295/c6431318e0e5d2284fc83e80e25c68ef2a24de0c22426b2ceab88e5f8374ae99/small.avif",
           "width": 533
         }
       }
@@ -2236,11 +3788,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/b55d7c76504a4e008308cb866b85ac65/e19fdf5c71204a029e1e4b9abe8510e41314779e44a51bffe23aa3e92e46256c/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 272305,
+          "url": "/content/cms/media/photo/rlcs-paris-major/b55d7c76504a4e008308cb866b85ac65/535d3cbbbaa2b85c732497b7a95670a2373c6ffedaa812cbb76432272dd6c9b7/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 111124,
           "url": "/content/cms/media/photo/rlcs-paris-major/b55d7c76504a4e008308cb866b85ac65/7effd362e1f3e00455693fe06e9de89e085f646d833e99aaa1d841b1f7d703f0/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 106412,
+          "url": "/content/cms/media/photo/rlcs-paris-major/b55d7c76504a4e008308cb866b85ac65/fe75c2a550f5520e8e29f163b456e16fa852b436181b1f8fc874066a3dbf73b7/small.avif",
           "width": 800
         }
       }
@@ -2257,11 +3823,25 @@
           "url": "/content/cms/media/photo/ewc-26/b617af6a25bf468a83cc2855fe400a25/f8af0e93a8b620c33306ab9ac12a6d9b259c11d91077e91a940e6b5e2fcd550d/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 23841,
+          "url": "/content/cms/media/photo/ewc-26/b617af6a25bf468a83cc2855fe400a25/2e66007579ba2af8941c755feba5d86dacd0d10cef888d43ad211e2ef18b9625/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 21574,
           "url": "/content/cms/media/photo/ewc-26/b617af6a25bf468a83cc2855fe400a25/3553b6faa55f8a49b04ac19e69839bb2d76d2677cf00d8b6d8e312d055644a02/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 16879,
+          "url": "/content/cms/media/photo/ewc-26/b617af6a25bf468a83cc2855fe400a25/e219383b14a31d52badd99f78782d612a05d8cf4bc76498e06f6a21bba2921fd/small.avif",
           "width": 533
         }
       }
@@ -2278,11 +3858,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/b8efc9dae371430dad4cf2722eb3a50d/f54a0e2901324ad4f7c7c29576384201edd37f1c079b3873fe5174cfd8aca04f/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 124301,
+          "url": "/content/cms/media/photo/living-the-dream-2026/b8efc9dae371430dad4cf2722eb3a50d/41a1482c8aa6e8affbe7b2d3ccd6b210fbfbae06d9283fbcb5a52e2806d5fc1a/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 53400,
           "url": "/content/cms/media/photo/living-the-dream-2026/b8efc9dae371430dad4cf2722eb3a50d/f7e524a26b6c44614b5b2288ebdca26f25cfef973d733e252258e7e7856e1c64/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 46923,
+          "url": "/content/cms/media/photo/living-the-dream-2026/b8efc9dae371430dad4cf2722eb3a50d/ac16258b9c9df32b5f4f008c9362684a0504086c6bdf594d205004df282acc64/small.avif",
           "width": 800
         }
       }
@@ -2299,11 +3893,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/b983ad8c360e41bebd1aa8d25300120e/944777ba349a3e6694a828831c4582c89454b86c27ebd28e91aae92c98bb40bd/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 30456,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/b983ad8c360e41bebd1aa8d25300120e/12ed959372a17296ad471cd152bc4ececc94cbf2ac27548f1206a849ff581307/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 24308,
           "url": "/content/cms/media/photo/telethon-gaming-2025/b983ad8c360e41bebd1aa8d25300120e/db01e8c7325ad7353d15c3d178c530c5d94254b0fc1075ce7a6dd2e40da693ec/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 19937,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/b983ad8c360e41bebd1aa8d25300120e/6dbef3c8473a60e7d75453f7228b095d7df41d5516ad0d5fc43ffb7a252c557d/small.avif",
           "width": 533
         }
       }
@@ -2320,11 +3928,25 @@
           "url": "/content/cms/media/photo/ewc-26/bb72d38d722042cfadf65c1877062a07/f2982f68c4bde6cff3e00c260f5a2d1d5f0d0f273b9a469aa602a19afd1efc20/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 90057,
+          "url": "/content/cms/media/photo/ewc-26/bb72d38d722042cfadf65c1877062a07/174e274e0af2abf50675b4954155c7ad195035ac9957d7f9f78bd93d8003bae0/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 37426,
           "url": "/content/cms/media/photo/ewc-26/bb72d38d722042cfadf65c1877062a07/e3ac359592dc0eb9fd172af89a22617d6639a5a67cda153255e9aeefae0bf22f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 31071,
+          "url": "/content/cms/media/photo/ewc-26/bb72d38d722042cfadf65c1877062a07/eee87d51c7491063c7d7cee7a8aa1ca5d6db4b7b8c3884fd6f44b9de6d36a487/small.avif",
           "width": 800
         }
       }
@@ -2341,11 +3963,25 @@
           "url": "/content/cms/media/photo/ewc-26/bbe85918fc3b4024924dacb1c8a22395/529013a05ae806cf915f2276ba063600c6440fb258afa02a7ce0ebaa71fa9890/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 80498,
+          "url": "/content/cms/media/photo/ewc-26/bbe85918fc3b4024924dacb1c8a22395/2854299391c6725158fc8f7886e8d5da4932750238676002af03bf922e45081f/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 41446,
           "url": "/content/cms/media/photo/ewc-26/bbe85918fc3b4024924dacb1c8a22395/eaa94db62538cc8cae2e128742f3b826efb9956d37e97504b1b0d31baad1a86b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 34969,
+          "url": "/content/cms/media/photo/ewc-26/bbe85918fc3b4024924dacb1c8a22395/97c4cb5d3c61430aab535f5f545d4be5a28e35459c467a4ad000b745d18e2165/small.avif",
           "width": 800
         }
       }
@@ -2362,11 +3998,25 @@
           "url": "/content/cms/media/photo/ewc-26/bd1988c7254a4e5993ac4338a9b52db8/6301ec6bd49869342c67e8d2e7e388a95d7a95a568a500aa3ee62529623fd4cd/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 61934,
+          "url": "/content/cms/media/photo/ewc-26/bd1988c7254a4e5993ac4338a9b52db8/bae5c5476230b355d93468100ef5f1c1a314775beec3ecd2bc4e978dd72e394e/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 49120,
           "url": "/content/cms/media/photo/ewc-26/bd1988c7254a4e5993ac4338a9b52db8/e2cc772871c929ab7367a1510fd367b4a41c9e8b22e85dae4bcbb6360be5f521/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 40633,
+          "url": "/content/cms/media/photo/ewc-26/bd1988c7254a4e5993ac4338a9b52db8/014c40d1dba148f2411a56bf813f0d6fc898964c55d8bd3d74e9834c5b2130b9/small.avif",
           "width": 533
         }
       }
@@ -2383,11 +4033,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/bd745fd88ec8482dbef358b6d262670d/2e7852badd6de7d124c7255d510931b6508013d1238f6ca0f9815b7ec220d6b7/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 139929,
+          "url": "/content/cms/media/photo/living-the-dream-2026/bd745fd88ec8482dbef358b6d262670d/55f1ed71ceae2b014b10f762dda9e9b5018d25d3a8a08d7ead885d8ad1c87a48/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 45728,
           "url": "/content/cms/media/photo/living-the-dream-2026/bd745fd88ec8482dbef358b6d262670d/63dfe276f80b2023ef2c08b15d0e766ee18d9bb7c08d0a2c594a66ffe00b406e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 42850,
+          "url": "/content/cms/media/photo/living-the-dream-2026/bd745fd88ec8482dbef358b6d262670d/42feb7dc13926238b334cfda0d0f4507a888663bc254c73012e319267ef6a6ed/small.avif",
           "width": 800
         }
       }
@@ -2404,11 +4068,25 @@
           "url": "/content/cms/media/video/concept-projects/bd971ae017e54767bbe9bac04558bbc2/8eadc42374d269e021ba14d275b5f95d0b696407730f92f8afafe715bf8518cd/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 9372,
+          "url": "/content/cms/media/video/concept-projects/bd971ae017e54767bbe9bac04558bbc2/11c2af545993b49a3de5d7ea2074ea6ca7e2fb83d350a94c7611f1b3c95d5487/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 4548,
           "url": "/content/cms/media/video/concept-projects/bd971ae017e54767bbe9bac04558bbc2/acaef97577d391b882079d4a4c825de1532830e6ce83864f324741bf6cbc77a7/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 3256,
+          "url": "/content/cms/media/video/concept-projects/bd971ae017e54767bbe9bac04558bbc2/e23d89e5aa0f0ce6156a41ac7b9087ad5e4a88e0552acc04edb301b2ccc5ba2c/small.avif",
           "width": 800
         }
       }
@@ -2425,11 +4103,25 @@
           "url": "/content/cms/media/photo/ewc-26/bdd92fc0c5754b07a25fe2a7645618c4/951f948a5a7654a75f2804d7fe07fd0a50adfefb3ea16cce748e21bc6f7ecb9e/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 65700,
+          "url": "/content/cms/media/photo/ewc-26/bdd92fc0c5754b07a25fe2a7645618c4/e5e293b1089e649a5ffd0234a31cb8639d99e8de5fadb5fae93e782ff4ded782/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 33132,
           "url": "/content/cms/media/photo/ewc-26/bdd92fc0c5754b07a25fe2a7645618c4/f9000f6a7f75efdcd19bb8fd8203a3d05ecfed549caf3d3f1df1ed3e52326da7/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 26701,
+          "url": "/content/cms/media/photo/ewc-26/bdd92fc0c5754b07a25fe2a7645618c4/a85a7b059983b511008bc45e8bcd46082656bd7d4ee4b363dcabf65dafd17c4d/small.avif",
           "width": 800
         }
       }
@@ -2446,11 +4138,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/be7af9e8938844d2aede8c59e1a78239/255fec5d140919574b51f5c0d6bb54ac2e9ad12e2ab00d38c219bc8c3f135d87/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 208263,
+          "url": "/content/cms/media/photo/rlcs-paris-major/be7af9e8938844d2aede8c59e1a78239/e332545ab80a82e197732bfe7369dd0fe0fcebdbebe7394a4f7561ecd2d4eb6c/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 75094,
           "url": "/content/cms/media/photo/rlcs-paris-major/be7af9e8938844d2aede8c59e1a78239/5d560fa59d3d76074635347e95eaedf950b69b9053bf66aa0b252c6e38af8a8b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 69605,
+          "url": "/content/cms/media/photo/rlcs-paris-major/be7af9e8938844d2aede8c59e1a78239/0366d5f6b0cbf7bc70c6fe0dedee53d96c0e98c4b8e5ce01a5968f76e646dd30/small.avif",
           "width": 800
         }
       }
@@ -2467,11 +4173,25 @@
           "url": "/content/cms/media/video/concept-projects/bfdb5033d8ce4bc29057905ba292b128/59af075a614a508b4e6154f2a34b9535eac133fceea0a14cea9bb6cab47d1e54/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 16258,
+          "url": "/content/cms/media/video/concept-projects/bfdb5033d8ce4bc29057905ba292b128/5d4a610e96470512bbb3acc8788c3c98beb9f10c8bd06e7b955c6ed6d81dcb0f/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 7676,
           "url": "/content/cms/media/video/concept-projects/bfdb5033d8ce4bc29057905ba292b128/37c1f9766c10f7fd4e329cafbd5c69f65037422c458316b3eeb5040935165677/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 6865,
+          "url": "/content/cms/media/video/concept-projects/bfdb5033d8ce4bc29057905ba292b128/7fc13bcfc06e2951fe8187fb91eb9858d05084a6dde2573088b3797a43e8087a/small.avif",
           "width": 800
         }
       }
@@ -2488,11 +4208,25 @@
           "url": "/content/cms/media/photo/ewc-26/c0db94a064894a5d8aa4b7a4e4e5f784/f18594d5386ed085046a849fb93e751a16cb2c7e685c3e127f37e23c9cfe55ba/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 99539,
+          "url": "/content/cms/media/photo/ewc-26/c0db94a064894a5d8aa4b7a4e4e5f784/800333d47bb5f38eae96a4ebf565de228e74eb04a1fedae333540ae3b3e79395/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 51402,
           "url": "/content/cms/media/photo/ewc-26/c0db94a064894a5d8aa4b7a4e4e5f784/470eaa5d171e0d1caa04eeab8eafbeb9298e1199c2e5e62561eb48185c0ea1dd/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 40768,
+          "url": "/content/cms/media/photo/ewc-26/c0db94a064894a5d8aa4b7a4e4e5f784/c5c4662038bd0adcf6dbdab734e51f2995578eba8aedf36406cdafad44a67dff/small.avif",
           "width": 800
         }
       }
@@ -2509,11 +4243,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/c163462cb2614f30954b75d94fe3d0de/ba650d324da758377013d49b5a1ceea28bb1c59a3cfa4e962bd9fc63a1efb5df/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 87950,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c163462cb2614f30954b75d94fe3d0de/8bde00b3ce588822e4f2e2e220fa48379485e43366b43fc87b92f0497099c932/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 41182,
           "url": "/content/cms/media/photo/living-the-dream-2026/c163462cb2614f30954b75d94fe3d0de/4e3fe91d8151dbc29be1f12bb31da755286b6296d7889eb1a7a83cb435ab233f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 34888,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c163462cb2614f30954b75d94fe3d0de/8a1cc6f6bf30e9a2702883fa10e1f1fe31775c7e5a1171a1258714953a471dd3/small.avif",
           "width": 800
         }
       }
@@ -2530,11 +4278,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/c348b68d52f34c4886508e8a8582da5b/d908248b7e5d66190e45dcde3b3378954dbfb6399da6ef0185d16ba54c16c7c3/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 94396,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c348b68d52f34c4886508e8a8582da5b/49b6b1fa0750f7903132e1379910fdc2767b2ddd261208161cb29461d167740c/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 36070,
           "url": "/content/cms/media/photo/living-the-dream-2026/c348b68d52f34c4886508e8a8582da5b/1c3378a0769a6f9e52ceda92307bc36b75ad118f1943c7f74b479b7c92a9535f/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 34404,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c348b68d52f34c4886508e8a8582da5b/4464a575f482cf986d5fa6515c7d2505ad9a427b41b2cb3b4d49d59414a675de/small.avif",
           "width": 800
         }
       }
@@ -2551,11 +4313,25 @@
           "url": "/content/cms/media/video/sameztwitch/c3b20937d3e64ae19ffa7ebe26b22d6a/b7088f6a92536635ba47aebe422dfe0d798dc9a2236fc8a41956885338fa3c0c/large.webp",
           "width": 1600
         },
+        "largeAvif": {
+          "height": 900,
+          "mimeType": "image/avif",
+          "size": 73548,
+          "url": "/content/cms/media/video/sameztwitch/c3b20937d3e64ae19ffa7ebe26b22d6a/463b9dd14eb8a17a505fdc451b01be3683d646b2242669f85bc4e4a35ca6a4a5/large.avif",
+          "width": 1600
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 38764,
           "url": "/content/cms/media/video/sameztwitch/c3b20937d3e64ae19ffa7ebe26b22d6a/20e8073287959722538c3facdbb1ed8fa53489daed90678e334a69dd31c76c05/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 31143,
+          "url": "/content/cms/media/video/sameztwitch/c3b20937d3e64ae19ffa7ebe26b22d6a/fe7ef854e7ac5b7a05608c42a08ffbaa8da61d220f047481a8261ac4e4bd5e16/small.avif",
           "width": 800
         }
       }
@@ -2572,11 +4348,25 @@
           "url": "/content/cms/media/photo/ewc-26/c3cba77aca164addab2b39b853647b4e/6a9b84a22571cd796598eed8ccd70a9ea9ba924d5a0a103d3347a97632302e2e/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 72268,
+          "url": "/content/cms/media/photo/ewc-26/c3cba77aca164addab2b39b853647b4e/62bff172e977c79ee5916fe34ebc964b9b04c7a78a2f1388c1f72de5e4d364da/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 29866,
           "url": "/content/cms/media/photo/ewc-26/c3cba77aca164addab2b39b853647b4e/5b13329689b16a2a074128873d13647ccbf5c3e06b3ab389a5f9915f3ced1644/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 24529,
+          "url": "/content/cms/media/photo/ewc-26/c3cba77aca164addab2b39b853647b4e/c89f3921cd1dea0e2b574dc506cc2505da1bb255fa1cce2f8e8374ebcf7129a9/small.avif",
           "width": 800
         }
       }
@@ -2593,11 +4383,25 @@
           "url": "/content/cms/media/photo/ewc-26/c3feafd8b513445e88644f6e29104f2e/30ca3475d33818cf705e545ac42388df1bbef290f0881583f8bcaebd61e66f55/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 81487,
+          "url": "/content/cms/media/photo/ewc-26/c3feafd8b513445e88644f6e29104f2e/634888134f149c5a55777ce94dded79faab99fba4555b3ecabddb8cf947bb826/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 39548,
           "url": "/content/cms/media/photo/ewc-26/c3feafd8b513445e88644f6e29104f2e/bc2f19d724d5ca626f975006cf163906f89f487049ab0f87f1082e930eb7f75e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 30833,
+          "url": "/content/cms/media/photo/ewc-26/c3feafd8b513445e88644f6e29104f2e/fdec90f4b00425f1a146d6bed8fc3e99b823c60f203752765629b3ea98b1fc14/small.avif",
           "width": 800
         }
       }
@@ -2614,11 +4418,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/c483e945fffb44708722c1464b350af5/ebed1227487bf916ce6d6215331cdead216524a25e3700cddf77bfe36099b269/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 59316,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/c483e945fffb44708722c1464b350af5/112bf022caf6f8c1f075f8fa80e2a7912b265b3b8aa50bbd719da1cddd44cc5f/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 28182,
           "url": "/content/cms/media/photo/telethon-gaming-2025/c483e945fffb44708722c1464b350af5/6f55931059a43013a83900468ead120ef9a3263dcd4bb962c54ac2ae63d7c7d2/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 20987,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/c483e945fffb44708722c1464b350af5/97613d7856f37db6044e83f651cf41a38d3f61ac37bfc6b47d9f9ce49be4ca81/small.avif",
           "width": 800
         }
       }
@@ -2635,11 +4453,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/c574ee0969274d9ebb6ae56ae6be539a/f2679e1a38b2dfa28eeaf683eac9a10f2fb523ed9724524c7b2febaa0a34d72c/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 74725,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c574ee0969274d9ebb6ae56ae6be539a/d15c46857730de311e1b9f37cc1a227824e739768db2809b2111fa990a4ce41b/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 52304,
           "url": "/content/cms/media/photo/living-the-dream-2026/c574ee0969274d9ebb6ae56ae6be539a/f997ca0d7b8bf73aa25d2e2e9ba708b4d72ab145c2afa253f80783371023be54/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 49466,
+          "url": "/content/cms/media/photo/living-the-dream-2026/c574ee0969274d9ebb6ae56ae6be539a/fb66c49a6a3936a99a9450047fad781b5e418061d25d56db71ba2317a299ce2f/small.avif",
           "width": 533
         }
       }
@@ -2656,11 +4488,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/c66ac74710024e50b088db9e4acd00b0/ccc237265c38c2535b4068052c80603617327cb29caa8793cf6e906ff0af2351/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 70541,
+          "url": "/content/cms/media/photo/rlcs-paris-major/c66ac74710024e50b088db9e4acd00b0/6accd0545ae0ad1167eadd9a5eace555bd437534de82ec5019d132e6dd1b6b8c/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 55370,
           "url": "/content/cms/media/photo/rlcs-paris-major/c66ac74710024e50b088db9e4acd00b0/92e6793df4747607a9f3d4c852618517b623754c4bca3f3b0246b7794518e3f9/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 47311,
+          "url": "/content/cms/media/photo/rlcs-paris-major/c66ac74710024e50b088db9e4acd00b0/a45aefd4e83fa09818b4015c1efa9a8a1755b2e572779da18944c6c64882afb0/small.avif",
           "width": 533
         }
       }
@@ -2677,11 +4523,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/c7a3e2d60c49401d8a2c6bded1958719/3c3bbaacd89d48efe9dcb2c96d112d1801bf20527847f6ff42c2a24b97f4521d/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 93546,
+          "url": "/content/cms/media/photo/rlcs-paris-major/c7a3e2d60c49401d8a2c6bded1958719/e3ef67e33ac6a27f2bcfae9d9b17e1d8257ed19d48cb0abc1101c63ca127bceb/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 56396,
           "url": "/content/cms/media/photo/rlcs-paris-major/c7a3e2d60c49401d8a2c6bded1958719/f0925c77152dcc5ff193fa481369772ee7d4c43b2553d2db4b477f5b476d04a9/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 42576,
+          "url": "/content/cms/media/photo/rlcs-paris-major/c7a3e2d60c49401d8a2c6bded1958719/c2374ae5db906aa406ff7beeb2e1501f022d2f7861bf9006f036170403b21e57/small.avif",
           "width": 800
         }
       }
@@ -2698,11 +4558,25 @@
           "url": "/content/cms/media/photo/ewc-26/c8877b4d814d41b381a99ef8f63d349b/7f15f313d568181f8b55bd235ae7f8b3255da901678d7b60d3c8a1cacb2c6d38/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 46275,
+          "url": "/content/cms/media/photo/ewc-26/c8877b4d814d41b381a99ef8f63d349b/11ee5afb3d3f2da0f5d9884bd4ecc38773e3565e2a6924117e5535587c5fd701/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 34018,
           "url": "/content/cms/media/photo/ewc-26/c8877b4d814d41b381a99ef8f63d349b/8ea3fbb532e892b2b722c71444107bb24ea57994bbf2294ef17680fe1288872f/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 29743,
+          "url": "/content/cms/media/photo/ewc-26/c8877b4d814d41b381a99ef8f63d349b/bf8aac75b75067d51eec7aefb700095dd112feed7b1b8b3cf7c2d3f4e56a81a8/small.avif",
           "width": 533
         }
       }
@@ -2719,11 +4593,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/cac4527076624fb8822bb3d2305560fe/0d52017b44292dd2900ed90287ab4f2457ecc6e6cabd52fbea503813f25f6578/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 100666,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/cac4527076624fb8822bb3d2305560fe/3e5cb303d738ff7dbe3fc5e724b64d9fd4a3613aa413a65596e26cda1a759649/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 45126,
           "url": "/content/cms/media/photo/telethon-gaming-2025/cac4527076624fb8822bb3d2305560fe/8fc936ecc5581f14a9c024579f8396054a108b73cfeb2d19959862ccf69dab52/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 38956,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/cac4527076624fb8822bb3d2305560fe/e3df2445f7e493315097b9e987dbcc4f0c3ed9c1772b9e30987bdd81a083eb8b/small.avif",
           "width": 800
         }
       }
@@ -2740,11 +4628,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/cc3dd04356de4f5eb36231a5518807ea/be6d072476480c72da108402bbe6d7962f3113e403b5040ac979a72c35d3d022/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57537,
+          "url": "/content/cms/media/photo/rlcs-paris-major/cc3dd04356de4f5eb36231a5518807ea/21f0cd8494818e6aaf7299bb924477a7b89a09e0333fae6abcd92015bb242635/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 38010,
           "url": "/content/cms/media/photo/rlcs-paris-major/cc3dd04356de4f5eb36231a5518807ea/4f593cbb92e9acba18904ff9c4e6fc20099c8a88680cd93417c50fcce4599caf/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 35203,
+          "url": "/content/cms/media/photo/rlcs-paris-major/cc3dd04356de4f5eb36231a5518807ea/d0ad1e6593f98ae9304523f518142c351f501c37b28af601461938f85273778c/small.avif",
           "width": 533
         }
       }
@@ -2761,11 +4663,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/ce01c1fbe62f49a281097d0d956e363a/9908187fc54877ea26806e14638d9b867510a07e011ecb721ecdbf4b4638f884/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 34005,
+          "url": "/content/cms/media/photo/living-the-dream-2026/ce01c1fbe62f49a281097d0d956e363a/629302cb9aeccf99e5e3003ee4e7fc0ed51ba38fcf368e726babedbe63b8ff7f/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 30424,
           "url": "/content/cms/media/photo/living-the-dream-2026/ce01c1fbe62f49a281097d0d956e363a/85f84154d31239c4199d6c1c3faa11b85ed63461e84428e0ed808b9385badae9/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 23465,
+          "url": "/content/cms/media/photo/living-the-dream-2026/ce01c1fbe62f49a281097d0d956e363a/b4ff5f948996c9abdfa75908ebfe0aeee3387d4cf7031f15a50a7ce427497293/small.avif",
           "width": 533
         }
       }
@@ -2782,11 +4698,25 @@
           "url": "/content/cms/media/photo/ewc-26/cf379d322dcd4d0c9b1f7673e5b77075/22b5a2039608cc32d38bb8238c82c2425cfdf3e9b4c5c7f554c9715edd0d43f0/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 67676,
+          "url": "/content/cms/media/photo/ewc-26/cf379d322dcd4d0c9b1f7673e5b77075/ee37b8a41ce5bfbb16c760e8d9e7b0b5b5b8915d00704e33b085b4527469de7b/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 36558,
           "url": "/content/cms/media/photo/ewc-26/cf379d322dcd4d0c9b1f7673e5b77075/ec925c33212bb9a35930611c19af2223784910fcfbdc6762cc9bcd71ebcc2593/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 27909,
+          "url": "/content/cms/media/photo/ewc-26/cf379d322dcd4d0c9b1f7673e5b77075/b98cd14c33f9ca0d26a9974c568bf26f4b1454cb47ed7a8d4bbbd111f778a554/small.avif",
           "width": 800
         }
       }
@@ -2803,11 +4733,25 @@
           "url": "/content/cms/media/video/mcskyz-hvf/d209d2b0c14248ec873d59c0a15fa284/c87124c3b9abfb77a3cdffa91e8f7621ecb68dcd83086ec3f5dc927092ab056c/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 27254,
+          "url": "/content/cms/media/video/mcskyz-hvf/d209d2b0c14248ec873d59c0a15fa284/f6a0554e8a76d3fd8904f662ebb6210248f31b110ee37ff98d88389cd7b9b7bd/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 14126,
           "url": "/content/cms/media/video/mcskyz-hvf/d209d2b0c14248ec873d59c0a15fa284/eb1f6d597aa7c22095920c2be6ce4510403cb3dd61d7f4567d6757514223f99e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 10077,
+          "url": "/content/cms/media/video/mcskyz-hvf/d209d2b0c14248ec873d59c0a15fa284/60ffceea8b3d8b115566c3a1cc614c3702ef47198d3decdaaf993e3817233c57/small.avif",
           "width": 800
         }
       }
@@ -2824,11 +4768,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/d6212d67600c42aa8ec2a76d1e48ff86/4e3a83d83990ec81bc899e658e0626f19ede64b76ea497a4d983e6603b41ab22/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 43270,
+          "url": "/content/cms/media/photo/living-the-dream-2026/d6212d67600c42aa8ec2a76d1e48ff86/e5ba74f71ecdd37ea4df6bba2809c2a6aed7d1a08da5294900dd85b6276bc485/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 26544,
           "url": "/content/cms/media/photo/living-the-dream-2026/d6212d67600c42aa8ec2a76d1e48ff86/cdfd1b876e39e4710b0a1b0d65d10ec293067e34b134416e80228b1855e43c8b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 19019,
+          "url": "/content/cms/media/photo/living-the-dream-2026/d6212d67600c42aa8ec2a76d1e48ff86/0f09cfe7119a08e0603e508900a20211b103f9ea2fed88f250d491de38b78cd6/small.avif",
           "width": 800
         }
       }
@@ -2845,11 +4803,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/d75008470610443cbce8014d86565378/f91689c7cb21ffa0bff7bff29d29b1189df9905a0732fbc91d529098432d2b6d/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 49884,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/d75008470610443cbce8014d86565378/7c8acd4413c39c57c9c8f6fe733681b532beb88b2cc1d366fb38f89fb52de604/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 36396,
           "url": "/content/cms/media/photo/telethon-gaming-2025/d75008470610443cbce8014d86565378/c855bb123f8ef76681674dd91766bfe885151bd7dbd6ed36c733e3fc5ac2c744/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 30650,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/d75008470610443cbce8014d86565378/49102f5baaa267494955a3ded9cce56c9b10378b2bdac8683f81eafb557bcf3d/small.avif",
           "width": 533
         }
       }
@@ -2866,11 +4838,25 @@
           "url": "/content/cms/media/photo/ewc-26/d7cae93438c346efb377b1a4704e296a/5891610141e46c7cb3b8931724f797c664d6f1a57482095ec9a85b231d730393/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 24343,
+          "url": "/content/cms/media/photo/ewc-26/d7cae93438c346efb377b1a4704e296a/3ccbbc23febc5d6218821878e737e1cd3d8ce858da6cdd0ac8e10bf555ad5906/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 23766,
           "url": "/content/cms/media/photo/ewc-26/d7cae93438c346efb377b1a4704e296a/3df0fb147dd3d95b47d7a8bbe0f2959387651a6e433b8bce5416abd6fd42d7f0/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 17577,
+          "url": "/content/cms/media/photo/ewc-26/d7cae93438c346efb377b1a4704e296a/0f1bf8b5dd5f0c52ade6f7f729e85e7cdc55434f3cf6d0d4431dec01ee9e1c07/small.avif",
           "width": 533
         }
       }
@@ -2887,11 +4873,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/dbe0634ed7dc4702bed799e0d5e3eac5/820afbc64d613ffd413f880855ad3a905425c4fb3f2bc50c4e1ac34a194c9ac9/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 53253,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/dbe0634ed7dc4702bed799e0d5e3eac5/03fe69c0b1ef850a225542479ed666f8df9260aaae7d3d913d0ce6c4ed12a1a1/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 45380,
           "url": "/content/cms/media/photo/telethon-gaming-2025/dbe0634ed7dc4702bed799e0d5e3eac5/53956a832c3edb957b91f5f1327f37b565553d9f11d9b6a3a0a30a07ccf83d03/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36191,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/dbe0634ed7dc4702bed799e0d5e3eac5/9f002087fa0111a5e073bc7869016c96f555b76334a99ea6a5145d12995bda1c/small.avif",
           "width": 533
         }
       }
@@ -2908,11 +4908,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/dd20130c87064611884b922d2b229ad8/c3a68e1e5ec4dec14ecd0cd80af0dee3190a255aa081057d088693e45f050c92/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 37815,
+          "url": "/content/cms/media/photo/rlcs-paris-major/dd20130c87064611884b922d2b229ad8/319ec83f61167706369db7ccd18dc7c19d8d1493fad891d650e4e7766666caee/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 32916,
           "url": "/content/cms/media/photo/rlcs-paris-major/dd20130c87064611884b922d2b229ad8/04dc0a057c05846768d06651a24da7950ace450bd986132420855e6be581668e/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 25870,
+          "url": "/content/cms/media/photo/rlcs-paris-major/dd20130c87064611884b922d2b229ad8/f6c513f50d8f18ecff0f28889280ac3ff0520c66e03ee47d9654d59b299632db/small.avif",
           "width": 533
         }
       }
@@ -2929,11 +4943,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/ddb4619fc09e4efc97d74880df457f56/0791a0e3aced8fc1d1f4551fd1ab2312b108fefe74646ff87cc05398633be937/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 75241,
+          "url": "/content/cms/media/photo/rlcs-paris-major/ddb4619fc09e4efc97d74880df457f56/3dd5b85f5d4d234b596703f1f09161969935b7902d8c1459b077fc34f0b80f50/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 49480,
           "url": "/content/cms/media/photo/rlcs-paris-major/ddb4619fc09e4efc97d74880df457f56/dbe595163480a4d1b98056431323412f11c23b1795a1c5cee7b8eb176a12877a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 43778,
+          "url": "/content/cms/media/photo/rlcs-paris-major/ddb4619fc09e4efc97d74880df457f56/8ba2d697ce9bfd740b68498216ed9b7a3bc14d549353800068a719caa2951b79/small.avif",
           "width": 533
         }
       }
@@ -2950,11 +4978,25 @@
           "url": "/content/cms/media/photo/ewc-26/de54111819ae49d4899fac61acf0be4d/e40c070383c700c20d080cf4637f27e95b6f50e90864802b314dad1c7d731a86/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 38352,
+          "url": "/content/cms/media/photo/ewc-26/de54111819ae49d4899fac61acf0be4d/ec92d04b7b6877ff87314984507b1ed7843d9943cc215c9fc18de29f8752d7a8/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 20382,
           "url": "/content/cms/media/photo/ewc-26/de54111819ae49d4899fac61acf0be4d/4d63a77702bea3d8832118b482b964077a0bc47f3c67fa94d5acb21e1518511e/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 15705,
+          "url": "/content/cms/media/photo/ewc-26/de54111819ae49d4899fac61acf0be4d/60b6ec43fd3ce65a56829347319384a18e0b3b180a01f643eadccc1601c3634d/small.avif",
           "width": 800
         }
       }
@@ -2971,11 +5013,25 @@
           "url": "/content/cms/media/photo/ewc-26/df3a8c3c1b4540ffa602d127d52dcafd/94db7dc1ebffc137d43f7f965e21c69d2d1f3d149923418e5b42b6d990cd4f09/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 58858,
+          "url": "/content/cms/media/photo/ewc-26/df3a8c3c1b4540ffa602d127d52dcafd/0d1d4038d60269d09ecca05ef08e73f1d8dac8bc67bd651d82a9884ef84545f0/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 47816,
           "url": "/content/cms/media/photo/ewc-26/df3a8c3c1b4540ffa602d127d52dcafd/5c9bc7e6ad847030e71d970f586c455ea7956b3a864dea70a904890e3a9773e4/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 37490,
+          "url": "/content/cms/media/photo/ewc-26/df3a8c3c1b4540ffa602d127d52dcafd/8e158349cacc86e9d0defbdbad7579c2ca403e7d8b50ee1b5b7f3e2d769b808c/small.avif",
           "width": 533
         }
       }
@@ -2992,11 +5048,25 @@
           "url": "/content/cms/media/video/mcskyz-hvf/e0365d70deb74115a6df7cc76c526e74/cd61a99be0ac5d66c19beffddd979af7606e62b21c4e64d7662d2f0a5a094a50/large.webp",
           "width": 1920
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 24212,
+          "url": "/content/cms/media/video/mcskyz-hvf/e0365d70deb74115a6df7cc76c526e74/efa7657817ed3bb9fa9a37a65e4ffcb9cdda7b6a86d90af92b900965c9aaf472/large.avif",
+          "width": 1920
+        },
         "small": {
           "height": 450,
           "mimeType": "image/webp",
           "size": 6938,
           "url": "/content/cms/media/video/mcskyz-hvf/e0365d70deb74115a6df7cc76c526e74/7ed2b4af4236dc78771dbadede1cc2447587b850926a6df147f6bad0d1fb08e5/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 450,
+          "mimeType": "image/avif",
+          "size": 5662,
+          "url": "/content/cms/media/video/mcskyz-hvf/e0365d70deb74115a6df7cc76c526e74/7bb8bcc3139827b9afb5d674f629d5930ec8d591def2a0ea37b08c1ca8165b51/small.avif",
           "width": 800
         }
       }
@@ -3013,11 +5083,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/e133d69ba8014746909c9301393d31a4/e56a985029ba0b85ef082ab22bac1c8a096b579cecdb973b4d778e4daa7ea211/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57138,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/e133d69ba8014746909c9301393d31a4/3071d69cd260af6c47dcd8fc45a3086d7eebd2b1f104c1c1e9b43cbb37042286/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 42934,
           "url": "/content/cms/media/photo/telethon-gaming-2025/e133d69ba8014746909c9301393d31a4/3ebac8695184a80ee57ebcf1631614248cb18d018bcd77b9b65b756a200d7f56/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36617,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/e133d69ba8014746909c9301393d31a4/301ea1518eb9b02cbacb60f3af7a1fcb08c4aed5f6127d1512fe06912dfcd698/small.avif",
           "width": 533
         }
       }
@@ -3034,11 +5118,25 @@
           "url": "/content/cms/media/photo/ewc-26/ea05fb389d404b09b3d5bdd60375a62b/d6c31f52c2495d5958ad2f04967bee9aea0c966b50f5373d30e9e9ed80b02d27/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 33865,
+          "url": "/content/cms/media/photo/ewc-26/ea05fb389d404b09b3d5bdd60375a62b/eba2537644f669e5ed3b1dfc87530b89f929bf3dedd696387f7903bcc65a4905/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 33084,
           "url": "/content/cms/media/photo/ewc-26/ea05fb389d404b09b3d5bdd60375a62b/3d4be7ac133ce42fd8a0bb861e11ec73dd23df0c0d4d09c5a03abfa47bec3d05/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 24014,
+          "url": "/content/cms/media/photo/ewc-26/ea05fb389d404b09b3d5bdd60375a62b/8d59b7d1daa59f1b44c9c555a978a784b29607adaa5050147eccb094b7e1c045/small.avif",
           "width": 533
         }
       }
@@ -3055,11 +5153,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/ea9e14b0f1ce4755aa4d038229fd7978/f2ca1b173395242426d707378b2c506bdcc27bdc5a356027b98b562f9c3b6bbd/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 240068,
+          "url": "/content/cms/media/photo/living-the-dream-2026/ea9e14b0f1ce4755aa4d038229fd7978/d470d0379d32ce381b9ddddd9758f0a8fecce59afb833f41d40cc33363143322/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 92670,
           "url": "/content/cms/media/photo/living-the-dream-2026/ea9e14b0f1ce4755aa4d038229fd7978/24e42a93d045307a2730a543e9d6b762fda814745fd836c67afbaaaf9e755e58/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 80864,
+          "url": "/content/cms/media/photo/living-the-dream-2026/ea9e14b0f1ce4755aa4d038229fd7978/0a7796b0e59df142fd2df25c768f6aab8289d16d65259a8e3d3cad4ce088fe0e/small.avif",
           "width": 800
         }
       }
@@ -3076,11 +5188,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/eb9ec97b8ccf4b049f99da1c58b2bb98/2c0b21a3b609f8d706d624efc79f3dd1cbd3d81faaaa17e389aa9b899f887785/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 85985,
+          "url": "/content/cms/media/photo/rlcs-paris-major/eb9ec97b8ccf4b049f99da1c58b2bb98/a0469965b54c4c80aa6efc3fec852f16ef5882c7ed23e5984a280e9aa2d9ca16/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 42498,
           "url": "/content/cms/media/photo/rlcs-paris-major/eb9ec97b8ccf4b049f99da1c58b2bb98/b13895d7b86fc205fb9f8fc2b5b7f557754201fb94127557dafda3ec3a1e9b5d/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 33189,
+          "url": "/content/cms/media/photo/rlcs-paris-major/eb9ec97b8ccf4b049f99da1c58b2bb98/ef95514e7c3fb462656fb20d1f6ccb22fe316ebd663f5f441b4f7ec43a3d67fd/small.avif",
           "width": 800
         }
       }
@@ -3097,11 +5223,25 @@
           "url": "/content/cms/media/photo/ewc-26/ec7079b2fb534d9596b5690c76275015/2480aed6f2e951f8d8da29774c17d19307a584c30e22c7efc29566ecac9bb636/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 62850,
+          "url": "/content/cms/media/photo/ewc-26/ec7079b2fb534d9596b5690c76275015/bfd0a88c6e6a9c89a6cd3b4141a49e88b1e772b855c9594fee813d85fd6c9e40/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 25684,
           "url": "/content/cms/media/photo/ewc-26/ec7079b2fb534d9596b5690c76275015/e1c23fdbc847dd7e711d3b5055da1ea704755b6709e9e0f3d907371f436c688b/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 20436,
+          "url": "/content/cms/media/photo/ewc-26/ec7079b2fb534d9596b5690c76275015/412273716103ca1991a23c21d05e9787d290fd5dda4d262f7d762493e725e047/small.avif",
           "width": 800
         }
       }
@@ -3118,11 +5258,25 @@
           "url": "/content/cms/media/photo/ewc-26/ec8688c4460d41618984a23593df3316/9980db0683b1909b6ca8dcf1542b7c050278a67c04a6859a55418d6fd03806cd/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 91178,
+          "url": "/content/cms/media/photo/ewc-26/ec8688c4460d41618984a23593df3316/2c5e4ca6b2cef65ccbf857fbcb3ffcf544df58f9ec8743502c68746d2c902e1d/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 48730,
           "url": "/content/cms/media/photo/ewc-26/ec8688c4460d41618984a23593df3316/33347679c26d6cf4d61bebbd81be1f88826e396bd1e319c8fa66d1631eddb53c/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 39842,
+          "url": "/content/cms/media/photo/ewc-26/ec8688c4460d41618984a23593df3316/321fe1209d56f5ba8bd5ba5af4b5e5459f5ccbe0183b4f3371cf0720d896dc58/small.avif",
           "width": 800
         }
       }
@@ -3139,11 +5293,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/f0baa048f3de4b81adfb3859e12e2c1b/1a7b8329c3eafa934511c20b6d3ad370dd08b2b2d99f8c473233bdc48ef7c8e8/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 114069,
+          "url": "/content/cms/media/photo/rlcs-paris-major/f0baa048f3de4b81adfb3859e12e2c1b/8539c6806106d30dee32b6279e167bd625a4bc5cc24654b89f8e5e5d32a8534f/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 36630,
           "url": "/content/cms/media/photo/rlcs-paris-major/f0baa048f3de4b81adfb3859e12e2c1b/80a6dc062f5e8cce990b59e2ae4735a46a858304f465210e6e22e6c771f3e487/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 32412,
+          "url": "/content/cms/media/photo/rlcs-paris-major/f0baa048f3de4b81adfb3859e12e2c1b/b69fd94957e72defd44a9620b57c25a04fb01e05877669dc0303af6e74662433/small.avif",
           "width": 800
         }
       }
@@ -3160,11 +5328,25 @@
           "url": "/content/cms/media/photo/ewc-26/f1555adc21464220a4cec7dde53dc20b/a136518c7e23c8b0518a2fd898fcc6137163173d12f416b319c71b416c701a48/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 109259,
+          "url": "/content/cms/media/photo/ewc-26/f1555adc21464220a4cec7dde53dc20b/fc0aeb398083dde5131e8854ed6eb75b5b09adb27332e552a6838cd55700589d/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 41432,
           "url": "/content/cms/media/photo/ewc-26/f1555adc21464220a4cec7dde53dc20b/e8a2a6b099731f6bfabf9fe254427c90a40394b1fa3860387ae65fca1ec821f5/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 32703,
+          "url": "/content/cms/media/photo/ewc-26/f1555adc21464220a4cec7dde53dc20b/631a28ef7d7f7ca893abab6e54c628d0ecab9639a25d8c4a64e010042917cbb0/small.avif",
           "width": 800
         }
       }
@@ -3181,11 +5363,25 @@
           "url": "/content/cms/media/photo/ewc-26/f3d9b8078f6549cfb7f403c050ac5d92/5af16f541e942ec180651b03ce3998a649c34eb1f4911e6ddfc03529dd625536/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 52034,
+          "url": "/content/cms/media/photo/ewc-26/f3d9b8078f6549cfb7f403c050ac5d92/e43325cb5b37caa2d81ff5b39a8d47adc1f0226d71a83168087c18962fe03f26/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 46282,
           "url": "/content/cms/media/photo/ewc-26/f3d9b8078f6549cfb7f403c050ac5d92/a8c3ea16f470968253dd8f113cc6fb9369f95a4932acd4b98c81deac40a4b4e9/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 36891,
+          "url": "/content/cms/media/photo/ewc-26/f3d9b8078f6549cfb7f403c050ac5d92/b8c53504e860c03f17c463e16f9455a3fc0f2ccf356c9681799ffbb456cfaad0/small.avif",
           "width": 533
         }
       }
@@ -3202,11 +5398,25 @@
           "url": "/content/cms/media/photo/ewc-26/f98b49979ad94f67b6d6bbffd033ccf9/6416b7f2c65dcfa51717b4d53a02f27eb9fac3ff34e1d790a0e690a138c62883/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 57978,
+          "url": "/content/cms/media/photo/ewc-26/f98b49979ad94f67b6d6bbffd033ccf9/6137a71d226737786619390654199268d83416ff183dbfac15cd3edaa9ba77fa/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 33888,
           "url": "/content/cms/media/photo/ewc-26/f98b49979ad94f67b6d6bbffd033ccf9/a46a94a6c1f40fcf589d1164cc2aac43f52bc7e334a34bf1aadcc3c8dfe37674/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 24752,
+          "url": "/content/cms/media/photo/ewc-26/f98b49979ad94f67b6d6bbffd033ccf9/214642b3fe9e482c1f43d803f5ace9e630f6ebe4503fb016a7f8e1d2a6ef17cf/small.avif",
           "width": 800
         }
       }
@@ -3223,11 +5433,25 @@
           "url": "/content/cms/media/photo/ewc-26/f9a8d340cfe14b318ca4723b9ef4ec2a/fad6d6773e58af7f50618b828c4d7df6a74522847d94b4383b5c6d7e69e414ce/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 39086,
+          "url": "/content/cms/media/photo/ewc-26/f9a8d340cfe14b318ca4723b9ef4ec2a/6b7c7f89e79d42b2ec81e94426225d2ed2dcf01470830392af830beb1254df08/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 32572,
           "url": "/content/cms/media/photo/ewc-26/f9a8d340cfe14b318ca4723b9ef4ec2a/4b7df34150593bd14616ffe8a39c1a782de4e45f1fbe5358f7048765822312cf/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 25887,
+          "url": "/content/cms/media/photo/ewc-26/f9a8d340cfe14b318ca4723b9ef4ec2a/91bd2aaf83ca5f48ef07dec6a5c00786d144b3e9b28229424bd4b0f3e230e8d1/small.avif",
           "width": 533
         }
       }
@@ -3244,11 +5468,25 @@
           "url": "/content/cms/media/photo/rlcs-paris-major/fa8eee4faa5a4dee8925a52906170ee4/2a5094a163e1889f6858b65d01705dd18af7ead5543c3bfe653137ae4d12687e/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 67108,
+          "url": "/content/cms/media/photo/rlcs-paris-major/fa8eee4faa5a4dee8925a52906170ee4/9bea3caa79c3f9ee485356546cbad36a20408cc43930154e0fda322483d0dd2a/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 59782,
           "url": "/content/cms/media/photo/rlcs-paris-major/fa8eee4faa5a4dee8925a52906170ee4/688336dd48cfe1b2519e87b5bdefe2da433ccea606438b18f2b042a19f27814a/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 46794,
+          "url": "/content/cms/media/photo/rlcs-paris-major/fa8eee4faa5a4dee8925a52906170ee4/2e182afa153c6df2dd2a99bfb05b42ee7cfb20a834b0577a51f438fcb6d19bba/small.avif",
           "width": 533
         }
       }
@@ -3265,11 +5503,25 @@
           "url": "/content/cms/media/photo/ewc-26/fb79fe9993dd4e4a802ccde2f96f1947/fa25b20fef7d7bf027ddd236c5946ecc234f638268c8655db7aa0867938fe9b2/large.webp",
           "width": 720
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 39554,
+          "url": "/content/cms/media/photo/ewc-26/fb79fe9993dd4e4a802ccde2f96f1947/f653e2ce963c6a924761426a7306634901e6cfe8c415f554f5d44ae4dbf1e5c0/large.avif",
+          "width": 720
+        },
         "small": {
           "height": 800,
           "mimeType": "image/webp",
           "size": 42714,
           "url": "/content/cms/media/photo/ewc-26/fb79fe9993dd4e4a802ccde2f96f1947/6adad8f60f9a93144ad8dd6d1e4d781fbb442e9f21652dede910fd86a429397c/small.webp",
+          "width": 533
+        },
+        "smallAvif": {
+          "height": 800,
+          "mimeType": "image/avif",
+          "size": 28788,
+          "url": "/content/cms/media/photo/ewc-26/fb79fe9993dd4e4a802ccde2f96f1947/4557b960b31119c3f5dd20813d30ac7b6c0e94949effd4ba11282d4e29d48a20/small.avif",
           "width": 533
         }
       }
@@ -3286,11 +5538,25 @@
           "url": "/content/cms/media/photo/telethon-gaming-2025/fdf733c1336249eda3b23d9d726e1a1d/7f0b1dbf931442170e1f48b1b2f10f16113750f3d86da569d8f2e3df26fde9e9/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 135490,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/fdf733c1336249eda3b23d9d726e1a1d/533082cc541ccdd6c9af4bbf741a1216baa116536a2edbe9d4c8ec8f0455a93a/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 52950,
           "url": "/content/cms/media/photo/telethon-gaming-2025/fdf733c1336249eda3b23d9d726e1a1d/52f2226959c338a9713f284245441e7fe4de7c3aa92c56f1ff641d6f88b07baa/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 49979,
+          "url": "/content/cms/media/photo/telethon-gaming-2025/fdf733c1336249eda3b23d9d726e1a1d/f47e1406d5e6ec08435c9ceac238cd9f542b0fbb885b43bfaec9bc71637e2ef2/small.avif",
           "width": 800
         }
       }
@@ -3307,11 +5573,25 @@
           "url": "/content/cms/media/photo/living-the-dream-2026/fe618bb77b514d58a7376db98b3444a5/8bdac69e31fbced085f2286116d2747cb256392f30322730802fcdb965d18a3e/large.webp",
           "width": 1620
         },
+        "largeAvif": {
+          "height": 1080,
+          "mimeType": "image/avif",
+          "size": 84769,
+          "url": "/content/cms/media/photo/living-the-dream-2026/fe618bb77b514d58a7376db98b3444a5/5db9e5802b5f129cf7be226c05d1ac38beb3c31efd62bdbe2d057c92efe673c5/large.avif",
+          "width": 1620
+        },
         "small": {
           "height": 533,
           "mimeType": "image/webp",
           "size": 35142,
           "url": "/content/cms/media/photo/living-the-dream-2026/fe618bb77b514d58a7376db98b3444a5/8e94e69444e646010397e9f4b1c4f4dca236401c27edfda78800f1a80911d4f1/small.webp",
+          "width": 800
+        },
+        "smallAvif": {
+          "height": 533,
+          "mimeType": "image/avif",
+          "size": 28634,
+          "url": "/content/cms/media/photo/living-the-dream-2026/fe618bb77b514d58a7376db98b3444a5/e8bf3d2ef7de1242bc0289024b8e577c7798471886af88fed461a6085388603c/small.avif",
           "width": 800
         }
       }
@@ -3562,7 +5842,7 @@
       "url": "/photography/ewc-26"
     }
   ],
-  "revision": "a2b2493150008d0cd2139cd8c09fe24705029143bfc183589542ccf01853ac74",
+  "revision": "99de3bf41d12053700ed7b752c804302f243b9f2e59a1f4e283c1919f9868a8f",
   "version": 1,
   "videoShowcaseId": "8690d749560241fb81228012e8f18f9c"
 }

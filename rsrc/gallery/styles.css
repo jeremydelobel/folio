@@ -288,6 +288,9 @@ body[data-category="video"] .project__meta { padding-top: 10px; }
 .project__back, .project__playback, .project__meta a, .contact a { transition: opacity 240ms ease; }
 .project__back:hover, .project__playback:hover, .project__meta a:hover, .contact a:hover { opacity: .65; }
 .contact a:focus-visible { outline: 2px solid var(--white); outline-offset: 5px; }
+.contact { flex-wrap: wrap; }
+.contact__legal { flex-basis: 100%; margin: 0; font-size: 13px; font-weight: 500; line-height: 1.25; color: rgb(255 255 255 / 55%); }
+.contact__legal a { color: inherit; text-decoration: none; }
 
 .lightbox {
   position: fixed;
@@ -413,6 +416,7 @@ body[data-category="video"] .project__meta { padding-top: 10px; }
   .project__playback { right: max(16px, env(safe-area-inset-right)); bottom: 12px; }
   .contact { flex-direction: column; align-items: center; gap: 48px; }
   .contact__invitation { width: 100%; text-align: center; }
+  .contact__legal { text-align: center; }
   .contact__links {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

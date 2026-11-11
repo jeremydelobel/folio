@@ -51,8 +51,31 @@ body {
 .landing-v2-contact:hover { background: rgb(0 0 0 / 30%); }
 .landing-v2-contact:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 
+/* Same type as Contact, without the blurred backdrop; the negative margin keeps
+   the text itself 24px from the top and right edges while preserving the hit area. */
+.landing-v2-legal {
+  position: fixed;
+  z-index: 7;
+  top: max(24px, env(safe-area-inset-top));
+  right: max(24px, env(safe-area-inset-right));
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  margin: -8px -12px;
+  color: #fff;
+  font: 500 12px/18px "JetBrains Mono", monospace;
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: .6;
+  transition: opacity 140ms ease;
+}
+
+.landing-v2-legal:hover { opacity: 1; }
+.landing-v2-legal:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
 @media (pointer: coarse) {
   .landing-v2-contact { min-height: 44px; }
+  .landing-v2-legal { min-height: 44px; margin-top: -13px; }
 }
 
 .landing-v2 {
@@ -321,6 +344,7 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .landing-v2-contact,
+  .landing-v2-legal,
   .landing-v2-panel,
   .landing-v2-panel::after,
   .landing-v2-media-visual,

@@ -110,6 +110,16 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 .contact-footer a { display: inline-flex; align-items: center; min-height: 44px; transition: opacity 180ms ease; }
 .contact-footer a:hover { opacity: .65; }
 
+.contact-footer__legal {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgb(255 255 255 / 55%);
+}
+
+.contact-footer .contact-footer__legal a { min-height: 32px; }
+
 @keyframes contact-reel-loop {
   to { transform: translateX(-50%); }
 }

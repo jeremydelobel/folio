@@ -67,7 +67,7 @@ async function readManifest(signal) {
     }
   }
   const response = await fetch('/content/cms/manifest.json', { cache: 'no-cache', signal });
-  if (!response.ok) throw new Error('Le contenu du portfolio est indisponible. Réessaie.');
+  if (!response.ok) throw new Error('The portfolio content is unavailable. Try again.');
   return response.json();
 }
 
@@ -94,7 +94,7 @@ export async function loadContent(signal) {
   const [manifest, { avif, av1 }] = await Promise.all([readManifest(signal), mediaFormats()]);
   if (manifest.version !== 1 || !Array.isArray(manifest.media) ||
       !Array.isArray(manifest.projects) || !Array.isArray(manifest.collaborations)) {
-    throw new Error('Le contenu du portfolio est invalide.');
+    throw new Error('The portfolio content is invalid.');
   }
   const media = new Map(manifest.media.map(item => [item.id, avif ? preferAvif(item) : item]));
   // Preserve the CMS library order for navigation through enlarged photos.

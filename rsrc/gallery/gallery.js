@@ -63,7 +63,7 @@ class Line {
     this.el.className = "rail";
     this.el.tabIndex = 0;
     this.el.setAttribute("role", "region");
-    this.el.setAttribute("aria-label", engine.rows === 1 ? "Images du projet" : number === 0 ? "Première ligne de photographies" : "Seconde ligne de photographies");
+    this.el.setAttribute("aria-label", engine.rows === 1 ? "Project images" : number === 0 ? "First row of photos" : "Second row of photos");
     this.el.setAttribute("aria-describedby", "gallery-help");
     this.track = document.createElement("div");
     this.track.className = "rail__track";
@@ -173,11 +173,11 @@ class Line {
     button.dataset.selected = String(index === this.selected);
     button.style.left = `${left - this.renderOrigin}px`;
     button.style.width = `${g.widths[index]}px`;
-    button.setAttribute("aria-label", `Agrandir la photographie ${photo.order + 1} — ${this.engine.title}`);
+    button.setAttribute("aria-label", `Enlarge photo ${photo.order + 1} — ${this.engine.title}`);
     const visible = left + g.widths[index] > this.offset && left < this.offset + this.viewport;
     img.width = photo.width;
     img.height = photo.height;
-    img.alt = `${this.engine.title} — photographie ${photo.order + 1}`;
+    img.alt = `${this.engine.title} — photo ${photo.order + 1}`;
     img.loading = this.initial && visible ? "eager" : "lazy";
     img.fetchPriority = this.initial && visible && !this.prioritized ? "high" : "low";
     if (this.initial && visible) this.prioritized = true;
@@ -387,7 +387,7 @@ class Line {
     this.target = this.offset;
     this.paint(true);
     this.updateSelection();
-    this.announcement.textContent = `Photographie ${this.photos[this.selected].order + 1}`;
+    this.announcement.textContent = `Photo ${this.photos[this.selected].order + 1}`;
   }
 }
 

@@ -1,7 +1,7 @@
 "use strict";
 
 import { beginMediaLoad } from "./media-loading.js";
-import { loadContent, videoSource } from "./cms.js?v=20261110-perf";
+import { loadContent, videoSource } from "./cms.js?v=20261223";
 
 let photographySources = [];
 

@@ -58,10 +58,10 @@ export class Showcase {
           resolve(image);
         }
       };
-      const deadline = setTimeout(() => finish(new Error('La photo tarde à charger. Réessaie.')), 15000);
-      entry.cancel = () => finish(new DOMException('Chargement annulé', 'AbortError'));
-      image.onload = () => image.decode().then(() => finish(), () => finish(new Error('Cette photographie est indisponible.')));
-      image.onerror = () => finish(new Error('Cette photographie est indisponible. Réessaie.'));
+      const deadline = setTimeout(() => finish(new Error('This photo is taking too long to load. Try again.')), 15000);
+      entry.cancel = () => finish(new DOMException('Loading cancelled', 'AbortError'));
+      image.onload = () => image.decode().then(() => finish(), () => finish(new Error('This photo is unavailable. Try again.')));
+      image.onerror = () => finish(new Error('This photo is unavailable. Try again.'));
       image.src = photo.url;
     });
     // A preload failure must not replace the photo that is already on screen.
@@ -144,6 +144,13 @@ export class Showcase {
     entry.image.remove();
     entry.image.removeAttribute('src');
     this.entries.delete(index);
+  }
+
+  // Interface expected by the carousel.
+  get controls() { return this.photos.length > 1; }
+
+  update({ active, playing, transitioning, reduced }) {
+    if (active) this.setPlaying(playing && !transitioning, reduced);
   }
 
   setPlaying(playing, reduced = false) {

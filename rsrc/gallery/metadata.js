@@ -1,5 +1,5 @@
 const monthYear = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
-const countFormat = new Intl.NumberFormat("de-DE");
+const countFormat = new Intl.NumberFormat("en-US");
 const formatDate = value => monthYear.format(new Date(`${value}T00:00:00Z`));
 
 export class ProjectMetadata {

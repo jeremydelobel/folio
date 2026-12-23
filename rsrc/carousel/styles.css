@@ -34,7 +34,11 @@ button { font: inherit; }
   min-height: 100svh;
   height: 100dvh;
   overflow: clip;
+  /* Horizontal gestures change project; zooming stays available. */
+  touch-action: pan-y pinch-zoom;
 }
+
+.project.is-zoomed { touch-action: auto; }
 
 .project__slides { position: absolute; inset: 0; }
 
@@ -59,6 +63,7 @@ button { font: inherit; }
   visibility: hidden;
 }
 
+.project__video,
 .project__photos,
 .project__image {
   position: absolute;
@@ -68,10 +73,20 @@ button { font: inherit; }
   pointer-events: none;
 }
 
-.project__photos {
-  z-index: -2;
+.project__media { position: absolute; inset: 0; }
+.project__media, .project__photos { z-index: -2; }
+
+/* Concept Projects: its bright video needs a shade behind the title. */
+.project__slide[data-project-id="a8ad91c750724b23898f88857b499f1a"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(0 0 0 / 25%);
+  pointer-events: none;
 }
 
+.project__video,
 .project__image {
   display: block;
   object-fit: cover;
@@ -130,6 +145,12 @@ button { font: inherit; }
   text-wrap: balance;
 }
 
+/* Video titles stay on one line: the script reduces the long ones. */
+.project[data-category="video"] .project__title {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
 .project__slide.is-active .project__identity { opacity: 1; }
 .project__slide.is-leaving .project__identity { opacity: 0; }
 .project__slide.is-entering .project__identity { opacity: 1; transition-delay: 180ms; }
@@ -149,7 +170,7 @@ button { font: inherit; }
   background: none;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  touch-action: inherit;
 }
 
 .project__nav--previous { left: 0; justify-content: flex-start; }
@@ -245,7 +266,6 @@ button { font: inherit; }
   cursor: pointer;
 }
 
-
 .project__playback {
   position: absolute;
   z-index: 5;
@@ -314,16 +334,6 @@ button:focus-visible {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-.project__link {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  cursor: pointer;
-}
-
-.project__link:focus-visible {
-  outline: 2px solid var(--white);
-  outline-offset: -8px;
-}
-
+.project__link { position: absolute; inset: 0; z-index: 1; color: inherit; }
+.project__link:focus-visible { outline: 2px solid var(--white); outline-offset: -8px; }
 .project__identity { pointer-events: none; }

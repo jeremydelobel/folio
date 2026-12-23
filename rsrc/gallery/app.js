@@ -1,8 +1,8 @@
 import { loadMediaImage, cancelImageLoad } from "/rsrc/js/media-loading.js";
-import { Gallery } from "./gallery.js?v=20260928-touch-drag";
-import { ProjectMetadata } from "./metadata.js";
-import { ProjectVideo } from "./video.js?v=20261110-perf";
-import { loadContent } from "/rsrc/js/cms.js?v=20261110-perf";
+import { Gallery } from "./gallery.js?v=20261223";
+import { ProjectMetadata } from "./metadata.js?v=20261223";
+import { ProjectVideo } from "./video.js?v=20261223";
+import { loadContent } from "/rsrc/js/cms.js?v=20261223";
 
 const isVideo = document.body.dataset.category === "video";
 const main = document.querySelector("main");
@@ -33,6 +33,7 @@ const PHOTO_WIPE_DURATION = 820 / 1.5;
 const photoCache = new Map();
 let photos = [], requestedPhotoIndex = 0, photoDirection = 1;
 let switchingPhoto = false, finishPhotoTransition;
+let photoSwipe = null, suppressClickUntil = 0;
 let gallery, project, activePhoto, origin, savedScroll;
 let request, lightboxRevision = 0;
 let closingAnimation, closingPhotoAnimation;
@@ -73,13 +74,13 @@ async function load() {
   status.hidden = loader.hidden = false;
   retry.hidden = true;
   message.classList.add("sr-only");
-  message.textContent = "Chargement du projet…";
+  message.textContent = "Loading project…";
   main.setAttribute("aria-busy", "true");
   try {
     const id = document.body.dataset.projectId;
     const content = await loadContent(signal);
     project = (isVideo ? content.videos : content.projects).find(item => item.id === id);
-    if (!project) throw new Error("Ce projet est introuvable.");
+    if (!project) throw new Error("This project could not be found.");
     backNavigation.querySelector("a").href = `${isVideo ? '/video' : '/photography'}#${project.slug}`;
     document.title = `Jérémy Delobel | ${project.title}`;
     details.render(project);
@@ -100,7 +101,7 @@ async function load() {
     main.setAttribute("aria-busy", "false");
     photos = project.photos.filter(photo => photo.prepared);
     if (!photos.length) {
-      if (!isVideo) showStatus(project.photos.length ? "Les images de ce projet sont indisponibles." : "Ce projet ne contient pas encore d’image.", true);
+      if (!isVideo) showStatus(project.photos.length ? "The images of this project are unavailable." : "This project has no images yet.", true);
       return;
     }
     container.hidden = false;
@@ -124,8 +125,8 @@ async function load() {
     clearTimeout(imageDeadline);
   } catch (error) {
     if (error.name === "AbortError") return;
-    showStatus(error.name === "TimeoutError" ? "Le chargement prend trop de temps. Réessaie." :
-      error instanceof TypeError ? "Le portfolio est indisponible. Réessaie." : error.message, true);
+    showStatus(error.name === "TimeoutError" ? "Loading is taking too long. Try again." :
+      error instanceof TypeError ? "The portfolio is unavailable. Try again." : error.message, true);
   } finally {
     void window.PageTransition.reveal();
   }
@@ -157,14 +158,14 @@ function preparePhoto(photo, priority = "low") {
       onReady: () => resolve(image),
       onError: () => {
         cancelImageLoad(image);
-        reject(new Error("Cette photographie est indisponible. Réessaie."));
+        reject(new Error("This photo is unavailable. Try again."));
       },
     });
   });
   const entry = { image, promise: null };
   photoCache.set(photo.id, entry);
   entry.promise = load(photo.variants.large.url).catch(() => {
-    if (photoCache.get(photo.id) !== entry) throw new DOMException("Chargement annulé", "AbortError");
+    if (photoCache.get(photo.id) !== entry) throw new DOMException("Loading cancelled", "AbortError");
     return load(photo.variants.small.url);
   }).catch(error => {
     if (photoCache.get(photo.id) === entry) photoCache.delete(photo.id);
@@ -190,7 +191,7 @@ function warmPhotoNeighbors() {
 
 function openPhoto(photo, source, image) {
   if (dialog.open) return;
-  const revision = ++lightboxRevision;
+  ++lightboxRevision;
   activePhoto = photo;
   requestedPhotoIndex = photos.indexOf(photo);
   slide.classList.add("is-opening");
@@ -199,59 +200,93 @@ function openPhoto(photo, source, image) {
   // Moving rows recycle their buttons while the lightbox is open. Restore
   // focus to a stable element, never to a button now showing a different photo.
   origin = source.classList.contains("rail") ? source : container;
-  enlarged.alt = `${project.title} — photographie ${photo.order + 1}`;
-  enlarged.width = photo.width;
-  enlarged.height = photo.height;
+  describePhoto(photo);
   loadMediaImage(enlarged, lightboxMedia, image?.naturalWidth ? image.currentSrc : photo.variants.small.url);
   savedScroll = { x: scrollX, y: scrollY };
   dialog.showModal();
   fitPhoto();
   close.focus({ preventScroll: true });
-  void preparePhoto(photo, "high").then(image => {
-    if (dialog.open && revision === lightboxRevision) {
-      cancelImageLoad(enlarged);
-      enlarged.src = image.src;
-      lightboxMedia.dataset.mediaState = "ready";
-    }
-  }).catch(() => {});
+  sharpenPhoto();
   warmPhotoNeighbors();
 }
 
-function wipePhoto(outgoing, direction) {
+function describePhoto(photo) {
+  enlarged.alt = `${project.title} — photo ${photo.order + 1}`;
+  enlarged.width = photo.width;
+  enlarged.height = photo.height;
+}
+
+function showPhoto(photo, source) {
+  cancelImageLoad(enlarged);
+  enlarged.src = source;
+  describePhoto(photo);
+  lightboxMedia.dataset.mediaState = "ready";
+  activePhoto = photo;
+  fitPhoto();
+}
+
+// Replace the thumbnail with the large version once it is decoded.
+function sharpenPhoto() {
+  const revision = lightboxRevision, photo = activePhoto;
+  void preparePhoto(photo, "high").then(image => {
+    if (dialog.open && revision === lightboxRevision) showPhoto(photo, image.src);
+  }).catch(() => {});
+}
+
+// Shows `photo` over the current one under complementary masks. The wipe can follow a finger
+// with paint(), then settle(1) keeps the new photo and settle(0) returns to the previous one.
+function wipePhoto(photo, image, direction) {
+  const previous = { photo: activePhoto, source: enlarged.src };
+  const outgoing = document.createElement("div");
+  outgoing.className = "lightbox__slide is-switching";
+  outgoing.setAttribute("aria-hidden", "true");
+  outgoing.append(lightboxMedia.cloneNode(true));
+  stage.prepend(outgoing);
   slide.classList.remove("is-opening");
-  if (gallery.reduced) {
-    outgoing.remove();
-    return Promise.resolve();
-  }
   slide.classList.add("is-switching");
-  outgoing.classList.add("is-switching");
-  const paint = reveal => {
+  showPhoto(photo, image.src);
+  let reveal = 0, frame = 0;
+  const paint = value => {
+    reveal = value;
     const hidden = (1 - reveal) * 100;
     // Complementary masks also clear the old image outside a new portrait.
     slide.style.clipPath = direction === 1 ? `inset(0 0 0 ${hidden}%)` : `inset(0 ${hidden}% 0 0)`;
     outgoing.style.clipPath = direction === 1 ? `inset(0 ${reveal * 100}% 0 0)` : `inset(0 0 0 ${reveal * 100}%)`;
   };
-  paint(0);
-  const start = performance.now();
-  return new Promise(resolve => {
-    let frame;
+  const clear = () => {
+    cancelAnimationFrame(frame);
+    outgoing.remove();
+    slide.style.removeProperty("clip-path");
+    slide.classList.remove("is-switching");
+    finishPhotoTransition = null;
+  };
+  const restore = () => {
+    clear();
+    if (dialog.open) showPhoto(previous.photo, previous.source);
+  };
+  const settle = target => new Promise(resolve => {
+    const from = reveal, start = performance.now();
+    // After a swipe, only slow down from the position of the finger.
+    const duration = from ? Math.max(180, PHOTO_WIPE_DURATION * Math.abs(target - from)) : PHOTO_WIPE_DURATION;
     const finish = () => {
-      cancelAnimationFrame(frame);
-      outgoing.remove();
-      slide.style.removeProperty("clip-path");
-      slide.classList.remove("is-switching");
-      finishPhotoTransition = null;
+      if (target) clear();
+      else restore();
       resolve();
     };
     finishPhotoTransition = finish;
     const tick = now => {
-      const t = gallery.reduced ? 1 : Math.min((now - start) / PHOTO_WIPE_DURATION, 1);
-      paint(t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-      if (t < 1) frame = requestAnimationFrame(tick);
+      const t = Math.min((now - start) / duration, 1);
+      const eased = from ? 1 - (1 - t) ** 3 : t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      paint(from + (target - from) * eased);
+      if (t < 1 && !gallery.reduced) frame = requestAnimationFrame(tick);
       else finish();
     };
-    frame = requestAnimationFrame(tick);
+    if (gallery.reduced) finish();
+    else frame = requestAnimationFrame(tick);
   });
+  finishPhotoTransition = clear;
+  paint(0);
+  return { paint, settle, restore };
 }
 
 async function advancePhoto() {
@@ -266,21 +301,8 @@ async function advancePhoto() {
   try {
     const image = await preparePhoto(photo, "high");
     if (!dialog.open || revision !== lightboxRevision) return;
-    const outgoing = document.createElement("div");
-    outgoing.className = "lightbox__slide";
-    outgoing.setAttribute("aria-hidden", "true");
-    outgoing.append(lightboxMedia.cloneNode(true));
-    stage.prepend(outgoing);
-    cancelImageLoad(enlarged);
-    enlarged.src = image.src;
-    enlarged.alt = `${project.title} — photographie ${photo.order + 1}`;
-    enlarged.width = photo.width;
-    enlarged.height = photo.height;
-    lightboxMedia.dataset.mediaState = "ready";
-    activePhoto = photo;
-    fitPhoto();
     delete button.dataset.loading;
-    await wipePhoto(outgoing, direction);
+    await wipePhoto(photo, image, direction).settle(1);
     if (revision !== lightboxRevision) return;
     photoAnnouncement.textContent = enlarged.alt;
     warmPhotoNeighbors();
@@ -301,6 +323,84 @@ function switchPhoto(direction) {
   if (!dialog.open || closingAnimation || photos.length < 2) return;
   requestedPhotoIndex = (requestedPhotoIndex + direction + photos.length) % photos.length;
   photoDirection = direction;
+  void advancePhoto();
+}
+
+// Touch: the next photo follows the finger, then completes its wipe or goes back.
+const SWIPE_START = 10;
+const SWIPE_DISTANCE = .2;
+const SWIPE_SPEED = .25;
+const zoomedIn = () => (window.visualViewport?.scale || 1) > 1.01;
+
+function movePhotoSwipe(event) {
+  const gesture = photoSwipe;
+  if (!gesture || event.pointerId !== gesture.id) return;
+  const dx = event.clientX - gesture.x;
+  if (!gesture.active) {
+    const dy = Math.abs(event.clientY - gesture.y);
+    if (dy > SWIPE_START && dy > Math.abs(dx)) { photoSwipe = null; return; }
+    if (Math.abs(dx) < SWIPE_START) return;
+    gesture.active = true;
+    // During a change, the gesture only asks for the photo after it.
+    gesture.queued = switchingPhoto;
+    // Arrows and keys wait for the end of the gesture.
+    switchingPhoto = true;
+    dialog.setPointerCapture(event.pointerId);
+  }
+  const elapsed = Math.max(1, event.timeStamp - gesture.time);
+  gesture.speed = gesture.speed * .4 + (event.clientX - gesture.lastX) / elapsed * .6;
+  gesture.lastX = event.clientX;
+  gesture.time = event.timeStamp;
+  const direction = dx < 0 ? 1 : -1;
+  if (direction !== gesture.direction) {
+    gesture.wipe?.restore();
+    gesture.wipe = null;
+    gesture.direction = direction;
+    if (gesture.queued) return;
+    ++lightboxRevision;
+    const photo = photos[(photos.indexOf(activePhoto) + direction + photos.length) % photos.length];
+    void preparePhoto(photo, "high").then(image => {
+      if (photoSwipe !== gesture || gesture.direction !== direction || gesture.wipe || gallery.reduced) return;
+      gesture.wipe = wipePhoto(photo, image, direction);
+      paintPhotoSwipe(gesture);
+    }).catch(() => {});
+  }
+  paintPhotoSwipe(gesture);
+}
+
+function paintPhotoSwipe(gesture) {
+  gesture.wipe?.paint(Math.min(1, Math.abs(gesture.lastX - gesture.x) / stage.clientWidth));
+}
+
+async function endPhotoSwipe(cancelled = false) {
+  const gesture = photoSwipe;
+  photoSwipe = null;
+  if (!gesture?.active) return;
+  suppressClickUntil = performance.now() + 400;
+  const { direction, wipe } = gesture;
+  const distance = Math.abs(gesture.lastX - gesture.x);
+  const speed = (performance.now() - gesture.time > 100 ? 0 : gesture.speed) * -direction;
+  const keep = !cancelled && (speed > SWIPE_SPEED || (distance > stage.clientWidth * SWIPE_DISTANCE && speed >= -SWIPE_SPEED));
+  if (gesture.queued) {
+    if (keep) switchPhoto(direction);
+    return;
+  }
+  if (!wipe) {
+    // The photo is still loading, or motion is reduced: use the regular change.
+    switchingPhoto = false;
+    if (keep) switchPhoto(direction);
+    else sharpenPhoto();
+    return;
+  }
+  const revision = lightboxRevision;
+  await wipe.settle(keep ? 1 : 0);
+  if (revision !== lightboxRevision) return;
+  if (keep) {
+    requestedPhotoIndex = photos.indexOf(activePhoto);
+    photoAnnouncement.textContent = enlarged.alt;
+  } else sharpenPhoto();
+  warmPhotoNeighbors();
+  switchingPhoto = false;
   void advancePhoto();
 }
 
@@ -326,6 +426,7 @@ function restorePage() {
   ++lightboxRevision;
   finishPhotoTransition?.();
   switchingPhoto = false;
+  photoSwipe = null;
   for (const button of photoNavigation) delete button.dataset.loading;
   for (const entry of photoCache.values()) {
     cancelImageLoad(entry.image);
@@ -350,6 +451,22 @@ for (const button of photoNavigation) {
 dialog.addEventListener("click", event => {
   if (event.target === dialog || event.target === stage || event.target.classList.contains("lightbox__slide")) closePhoto();
 });
+dialog.addEventListener("click", event => {
+  if (performance.now() > suppressClickUntil) return;
+  event.preventDefault();
+  event.stopPropagation();
+}, true);
+dialog.addEventListener("pointerdown", event => {
+  if (event.pointerType !== "touch") return;
+  // A second finger is a pinch, never a swipe.
+  if (!event.isPrimary) { void endPhotoSwipe(true); return; }
+  if (photos.length < 2 || closingAnimation || zoomedIn()) return;
+  photoSwipe = { id: event.pointerId, x: event.clientX, y: event.clientY, lastX: event.clientX,
+    time: event.timeStamp, speed: 0, active: false, direction: 0, wipe: null };
+});
+dialog.addEventListener("pointermove", movePhotoSwipe);
+dialog.addEventListener("pointerup", event => { if (event.pointerId === photoSwipe?.id) void endPhotoSwipe(); });
+dialog.addEventListener("pointercancel", event => { if (event.pointerId === photoSwipe?.id) void endPhotoSwipe(true); });
 dialog.addEventListener("cancel", event => {
   event.preventDefault();
   closePhoto();
@@ -360,7 +477,8 @@ window.addEventListener("wheel", event => {
   if (dialog.open && !event.ctrlKey && !event.metaKey) event.preventDefault();
 }, { passive: false });
 window.addEventListener("touchmove", event => {
-  if (dialog.open && event.touches.length === 1) event.preventDefault();
+  // Zoomed in, one finger moves around the photo.
+  if (dialog.open && event.touches.length === 1 && !zoomedIn()) event.preventDefault();
 }, { passive: false });
 document.addEventListener("keydown", event => {
   if (!dialog.open) return;

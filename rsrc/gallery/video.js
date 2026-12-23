@@ -1,5 +1,5 @@
 import { beginMediaLoad } from "/rsrc/js/media-loading.js";
-import { videoSource } from "/rsrc/js/cms.js?v=20261110-perf";
+import { videoSource } from "/rsrc/js/cms.js?v=20261223";
 
 export class ProjectVideo {
   constructor(surface) {
@@ -85,7 +85,7 @@ export class ProjectVideo {
   }
 
   update() {
-    const label = this.video.paused ? "Lire la vidéo" : "Mettre la vidéo en pause";
+    const label = this.video.paused ? "Play video" : "Pause video";
     this.button.dataset.paused = String(this.video.paused);
     this.button.setAttribute("aria-label", label);
     this.button.title = label;

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="noindex, nofollow" />
+    <!-- The decryption key is in the URL fragment: load nothing from third parties. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'" />
+    <title>Livre des recettes | Jérémy Delobel</title>
+    <link rel="icon" href="/rsrc/social/favicon.svg" />
+    <link rel="stylesheet" href="/rsrc/css/fonts.css?v=20261111-fonts" />
+    <link rel="stylesheet" href="/rsrc/recettes/styles.css?v=20261230" />
+    <script src="/rsrc/recettes/app.js?v=20261230" type="module"></script>
+  </head>
+  <body>
+    <main class="book">
+      <h1>Livre des recettes</h1>
+      <p class="book__status" id="status" role="status">Chargement…</p>
+      <noscript><p>Active JavaScript pour afficher le livre des recettes.</p></noscript>
+
+      <div id="content" hidden>
+        <div class="book__toolbar">
+          <div class="book__years" id="years" role="group" aria-label="Année d’encaissement"></div>
+          <div class="book__downloads">
+            <button type="button" id="download-xlsx">Télécharger pour Excel (.xlsx)</button>
+            <button type="button" id="download-csv">Télécharger en .csv</button>
+          </div>
+        </div>
+        <dl class="book__summary">
+          <div><dt>Total encaissé</dt><dd id="total"></dd></div>
+          <div><dt>Factures encaissées</dt><dd id="count"></dd></div>
+        </dl>
+        <table>
+          <thead><tr id="headers"></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>
